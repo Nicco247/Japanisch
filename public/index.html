@@ -60,6 +60,13 @@ button:focus-visible{outline:3px solid var(--sakura-deep);outline-offset:2px}
 .chapter[open] .chev{transform:rotate(180deg)}
 .chapter[open] summary{padding-bottom:4px;border-bottom:1px solid var(--line)}
 .chapter:not([open]){gap:0}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.btn svg{vertical-align:-3px}
+.line{display:grid;grid-template-columns:auto 1fr auto;gap:10px;align-items:center;text-align:left;width:100%}
+.line+.line{border-top:1px solid var(--line);padding-top:8px}
+.who{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:var(--sakura);font-weight:700;font-size:.85rem}
+.opts .opt{overflow-wrap:anywhere}
+[hidden]{display:none!important}
 .field{flex:1;min-width:0;border:1px solid var(--line);border-radius:999px;padding:11px 16px;background:var(--paper);color:var(--ink);font:inherit;text-transform:lowercase;letter-spacing:.1em}
 .code{font-size:1.4rem;letter-spacing:.15em;font-variant-numeric:tabular-nums}
 /* session shell */
@@ -296,12 +303,48 @@ const LESSONS=[
    {t:'せっしゃ|sessha|ich / は|wa|(Thema) / ラーメン|rāmen|Ramen / が|ga|(Partikel bei すき) / すき|suki|mögen / で|de|(ist) / ござる|gozaru|bin (altmodisch) / 。',k:'拙者はラーメンが好きでござる',de:'Ich, der Samurai, liebe Ramen.',n:'でござる ist ein altmodisches です. Bringt Japaner garantiert zum Lachen.'},
    {t:'ばか|baka|Dummerle / 、 / じょうだん|jōdan|Witz / だよ|da yo|ist (sag ich dir) / 。',k:'バカ、冗談だよ',de:'Du Dummerle, das war doch ein Witz.',n:'Mit Lächeln und weichem Ton ist ばか liebevoll. Bei Fremden besser nicht.'},
    {t:'おのれ|onore|du Schuft / 、 / おぼえて|oboete|merk dir (te-Form) / おれ|ore|sei (altmodisch) / ！',k:'おのれ、覚えておれ',de:'Du Schuft, das wirst du bereuen!',n:'Wörtlich „Merk dir das!“. Der klassische Satz des Bösewichts, wenn er flieht.'},
-   {t:'あほ|aho|Depp / ちゃう|chau|nicht (Osaka) / か|ka|(Frage) / ？',k:'アホちゃうか',de:'Bist du bescheuert? (Osaka-Dialekt)',n:'ちゃう ist Osaka-Dialekt für ちがう. Unter Freunden in Kansai ständig zu hören, eher frech als böse.'}]}
+   {t:'あほ|aho|Depp / ちゃう|chau|nicht (Osaka) / か|ka|(Frage) / ？',k:'アホちゃうか',de:'Bist du bescheuert? (Osaka-Dialekt)',n:'ちゃう ist Osaka-Dialekt für ちがう. Unter Freunden in Kansai ständig zu hören, eher frech als böse.'}]},
+ {title:'Alltagssätze',jp:'日常',seal:'日',
+  words:[
+   ['どこ','doko','wo, wohin','','','どこ|doko|wohin / に|ni|(Ziel) / いく|iku|gehst du / ？','Wohin gehst du?'],
+   ['あそこ','asoko','dort drüben','','ここ = hier, そこ = da (bei dir), あそこ = dort drüben.','あそこ|asoko|dort drüben / に|ni|zu / いきましょう|ikimashō|lass uns gehen / 。','Lass uns dort rübergehen.'],
+   ['どうやって','dō yatte','wie, auf welche Weise','','','えき|eki|Bahnhof / まで|made|bis / どうやって|dō yatte|wie / いきますか|ikimasu ka|kommt man? / 。','Wie komme ich zum Bahnhof?'],
+   ['〜まで','~made','bis …','','Das 〜 steht für einen Ort oder eine Zeit: えきまで = bis zum Bahnhof, ごじまで = bis 5 Uhr.','ごじ|goji|5 Uhr / まで|made|bis / はたらきます|hatarakimasu|arbeite / 。','Ich arbeite bis 5 Uhr.'],
+   ['あるく','aruku','zu Fuß gehen','歩く','te-Form: あるいて. あるいて いく = zu Fuß gehen.','あるいて|aruite|zu Fuß / ごふん|gofun|5 Minuten / です|desu|sind es / 。','Zu Fuß sind es 5 Minuten.'],
+   ['〜よう','~yō','lass uns … (locker)','','Lockere Form von 〜ましょう: いきましょう → いこう, たべましょう → たべよう, しましょう → しよう. Das 〜 steht für den Verbstamm.','はやく|hayaku|schnell / いこう|ikō|lass uns gehen / ！','Komm, lass uns schnell gehen!'],
+   ['なにする','nani suru','was machst du? (locker)','何する','Locker für なにを しますか.','きょう|kyō|heute / なに|nani|was / する|suru|machst du / ？','Was machst du heute?'],
+   ['そうしよう','sō shiyō','machen wir so','','Locker für そうしましょう. Die perfekte Zusage.','うん|un|ja / 、 / そうしよう|sō shiyō|machen wir so / ！','Ja, machen wir so!']],
+  sents:[
+   {t:'あそこ|asoko|dort drüben / に|ni|zu / いきませんか|ikimasen ka|wollen wir nicht gehen? / 。',k:'あそこに行きませんか',de:'Wollen wir dort hingehen?'},
+   {t:'うん|un|ja / 、 / いこう|ikō|lass uns gehen / ！',k:'うん、行こう',de:'Ja, lass uns gehen!',n:'いこう ist das lockere いきましょう.'},
+   {t:'それ|sore|das / 、 / やろう|yarō|lass uns machen / か|ka|(Frage) / ？',k:'それ、やろうか',de:'Wollen wir das machen?',n:'やる ist ein lockeres „machen“. やろうか = „Sollen wir …?“'},
+   {t:'いま|ima|gerade / なに|nani|was / してる|shiteru|machst du / ？',k:'今何してる',de:'Was machst du gerade?',n:'してる ist die gesprochene Form von している. Das い fällt einfach weg.'},
+   {t:'えき|eki|Bahnhof / まで|made|bis / どうやって|dō yatte|wie / いけば|ikeba|wenn man geht / いいですか|ii desu ka|ist es gut? / 。',k:'駅までどうやって行けばいいですか',de:'Wie komme ich am besten zum Bahnhof?',n:'〜ば いいですか = „Was soll ich am besten tun?“ Sehr nützlich, um nach dem Weg zu fragen.'},
+   {t:'あるいて|aruite|zu Fuß / いこう|ikō|lass uns gehen / か|ka|(Frage) / ？',k:'歩いて行こうか',de:'Sollen wir zu Fuß gehen?'}]}
+];
+// Listening dialogues: [speaker, Japanese, German]; a = right answer, w = wrong answers
+const DIALOGS=[
+ {lines:[['A','しゅうまつは なにか よていが ありますか。','Hast du am Wochenende etwas vor?'],['B','どようびに ともだちと えいがを みます。','Am Samstag schaue ich mit einem Freund einen Film.'],['A','いいですね。なんの えいがですか。','Schön. Was für ein Film?'],['B','にほんの アニメです。','Ein japanischer Anime.']],
+  q:'Was macht B am Samstag?',a:'Mit einem Freund einen Anime schauen',w:['Ramen essen gehen','Nach Kyoto reisen','Arbeiten']},
+ {lines:[['A','あした いっしょに ラーメンを たべませんか。','Wollen wir morgen zusammen Ramen essen?'],['B','ざんねんですけど、あしたは ちょっと… しごとなんです。','Schade, morgen geht es leider nicht. Ich muss arbeiten.'],['A','じゃあ、どようびは どうですか。','Und wie wäre Samstag?'],['B','どようびなら だいじょうぶです。','Samstag passt.']],
+  q:'Wann gehen die beiden Ramen essen?',a:'Am Samstag',w:['Morgen','Heute Abend','Gar nicht']},
+ {lines:[['A','にほんに いったことが ありますか。','Warst du schon mal in Japan?'],['B','いいえ、まだ ありません。でも らいねん いくつもりです。','Nein, noch nicht. Aber ich habe vor, nächstes Jahr hinzufahren.'],['A','どこに いきたいですか。','Wohin möchtest du?'],['B','きょうとで おてらを みたいです。','Ich möchte in Kyoto Tempel sehen.']],
+  q:'Was hat B vor?',a:'Nächstes Jahr nach Japan und in Kyoto Tempel sehen',w:['In Tokio einkaufen gehen','Japan noch einmal besuchen, weil es so schön war','Nie nach Japan fahren']},
+ {lines:[['A','すしと ラーメン、どちらが すきですか。','Was magst du lieber, Sushi oder Ramen?'],['B','ラーメンの ほうが すきです。','Ich mag Ramen lieber.'],['A','へえ、わたしも ラーメンが いちばん すきです。','Oh, ich mag Ramen auch am liebsten.'],['B','じゃあ、こんど いっしょに たべましょう！','Dann lass uns mal zusammen essen gehen!']],
+  q:'Was mögen beide am liebsten?',a:'Ramen',w:['Sushi','Kaffee','Tempura']},
+ {lines:[['A','もしもし、いま なにを していますか。','Hallo, was machst du gerade?'],['B','いま えきで ともだちを まっています。','Ich warte gerade am Bahnhof auf einen Freund.'],['A','そうなんだ。じゃあ、また あとで。','Ach so. Dann bis später.']],
+  q:'Wo ist B gerade?',a:'Am Bahnhof',w:['Zu Hause','Im Café','Bei der Arbeit']},
+ {lines:[['A','すみません、ここに すわっても いいですか。','Entschuldigung, darf ich mich hier hinsetzen?'],['B','はい、どうぞ。','Ja, bitte.'],['A','しゃしんを とっても いいですか。','Darf ich ein Foto machen?'],['B','すみません、ここで しゃしんは ちょっと…','Tut mir leid, Fotos sind hier leider nicht erlaubt.']],
+  q:'Was ist nicht erlaubt?',a:'Fotos machen',w:['Sich hinsetzen','Essen','Laut sprechen']},
+ {lines:[['A','あした ひま？','Hast du morgen Zeit?'],['B','うん、ひまだよ。','Ja, hab ich.'],['A','えいが みに いかない？','Wollen wir ins Kino?'],['B','いいね、いこう！','Gute Idee, los!']],
+  q:'Was machen die beiden morgen?',a:'Ins Kino gehen',w:['Zusammen arbeiten','Japanisch lernen','Gar nichts, B hat keine Zeit']},
+ {lines:[['A','すみません、えきまで どうやって いけば いいですか。','Entschuldigung, wie komme ich am besten zum Bahnhof?'],['B','あそこを みぎです。あるいて ごふんです。','Dort drüben rechts. Zu Fuß sind es 5 Minuten.'],['A','ありがとうございます。','Vielen Dank.']],
+  q:'Wie weit ist es zum Bahnhof?',a:'5 Minuten zu Fuß',w:['5 Minuten mit dem Bus','Eine Stunde zu Fuß','Er ist direkt nebenan']}
 ];
 // Chapters group lessons by index; lesson indexes must never change, saved progress uses them.
 const CHAPTERS=[
  {title:'Kapitel 1',name:'Ins Gespräch kommen',lessons:[0,1,2,3,4]},
- {title:'Kapitel 2',name:'Flüssiger reden',lessons:[5,6,7,8,9]},
+ {title:'Kapitel 2',name:'Flüssiger reden',lessons:[5,6,7,8,9,12]},
  {title:'Kapitel 3',name:'Spaß-Ecke: Spitznamen und Schimpfwörter',lessons:[10,11]}
 ];
 LESSONS.forEach(L=>L.words=L.words.map(([j,r,d,k,n,ex,exde])=>({j,r,d,k,n,ex:ex?{t:ex,de:exde}:null})));
@@ -365,13 +408,13 @@ console.assert(sim('コンニチハ','こんにちは')===1&&sim('あいう','�
 let voices=[];
 const loadVoices=()=>{try{voices=speechSynthesis.getVoices()}catch(e){}};
 const jaVoice=()=>voices.find(v=>v.lang&&v.lang.replace('_','-').toLowerCase().startsWith('ja'));
-function speak(text){
+function speak(text,slow){
   if(!('speechSynthesis' in window))return null;
   if(!voices.length)loadVoices();
   // Chrome drops an utterance spoken right after cancel(), so only cancel when something is playing
   if(speechSynthesis.speaking||speechSynthesis.pending)speechSynthesis.cancel();
   speechSynthesis.resume();
-  const u=new SpeechSynthesisUtterance(text.replace(/〜/g,''));u.lang='ja-JP';u.rate=.85;
+  const u=new SpeechSynthesisUtterance(text.replace(/〜/g,''));u.lang='ja-JP';u.rate=slow?.5:.85;
   const v=jaVoice();if(v)u.voice=v;
   speechSynthesis.speak(u);return u;
 }
@@ -415,7 +458,15 @@ function listen(btn){
 /* ---- building blocks ---- */
 const ICON_SPK='<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16 9a4 4 0 0 1 0 6M18.5 6.5a8 8 0 0 1 0 11"/></svg>';
 const ICON_MIC='<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg>';
-const listenBtn=t=>`<button class="listen" data-say="${esc(t)}">${ICON_SPK}<span>Anhören</span></button>`;
+const listenBtn=t=>`<button class="listen" data-say="${esc(t)}">${ICON_SPK}<span>Anhören</span></button><button class="listen" data-say="${esc(t)}" data-slow="1" aria-label="Langsam anhören">${ICON_SLOW}<span>Langsam</span></button>`;
+const ICON_SLOW='<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 16h14a4 4 0 0 0 0-8c-3 0-4 2-6 2S7 6 4 9"/><path d="M6 16v3M14 16v3"/></svg>';
+// Speak dialogue lines one after another; alternate pitch so the two speakers sound different
+function speakSeq(lines,slow){
+  if(!('speechSynthesis' in window))return;
+  if(speechSynthesis.speaking||speechSynthesis.pending)speechSynthesis.cancel();
+  const v=jaVoice();
+  lines.forEach((t,i)=>{const u=new SpeechSynthesisUtterance(t.replace(/ /g,''));u.lang='ja-JP';u.rate=slow?.5:.85;u.pitch=i%2?1.3:.85;if(v)u.voice=v;speechSynthesis.speak(u)});
+}
 function controls(say,targets){
   const mic=targets?`<button class="listen" data-mic="${esc(JSON.stringify(targets))}">${ICON_MIC}<span>Sprechen</span></button>`:'';
   return `<div class="row center">${listenBtn(say)}${mic}</div><div class="heard" aria-live="polite"></div>`;
@@ -432,7 +483,8 @@ const wordTargets=w=>w.j.startsWith('〜')?null:[w.j,w.k].filter(Boolean);
 
 const app=document.getElementById('app');
 app.addEventListener('click',e=>{
-  const say=e.target.closest('[data-say]');if(say)speak(say.dataset.say);
+  const say=e.target.closest('[data-say]');if(say)speak(say.dataset.say,!!say.dataset.slow);
+  const seq=e.target.closest('[data-seq]');if(seq)speakSeq(DIALOGS[+seq.dataset.seq].lines.map(l=>l[1]),!!seq.dataset.slow);
   const mic=e.target.closest('[data-mic]');if(mic)listen(mic);
   const t=e.target.closest('.tok');
   if(t){t.closest('.sentblock').querySelector('.gloss').textContent=`${t.dataset.j} · ${t.dataset.r} · ${t.dataset.d}`;speak(t.dataset.j)}
@@ -471,6 +523,11 @@ function home(){
       <button class="btn ${n?'ghost':''}" data-lesson="${i}">${n?'Nochmal':'Lernen'}</button></div>`}).join('')}
   </details>`}).join('')}
   <section class="panel">
+    <div class="row"><div class="seal jp" aria-hidden="true">耳</div>
+      <div class="grow"><strong>Hörtraining</strong><div class="hint">Nur zuhören, dann antippen, was gesagt wurde. Den Text siehst du erst danach.</div></div></div>
+    <div class="pair"><button class="btn ghost" id="hear1">Einzelsätze</button><button class="btn ghost" id="hear2">Kleine Gespräche</button></div>
+  </section>
+  <section class="panel">
     <div class="row"><div class="seal jp" aria-hidden="true">カ</div>
       <div class="grow"><strong>Katakana-Training</strong><div class="hint">15 Zeichen. Die, die du oft verwechselst, kommen öfter dran.</div></div>
       <button class="btn ghost" id="kata">Start</button></div>
@@ -495,6 +552,8 @@ function home(){
   </section></div>`;
   app.querySelector('#rev').onclick=startReview;
   app.querySelector('#kata').onclick=startKata;
+  app.querySelector('#hear1').onclick=startHearSentences;
+  app.querySelector('#hear2').onclick=startHearDialogs;
   app.querySelector('#fs').onclick=()=>{const d=document;(d.fullscreenElement?d.exitFullscreen():d.documentElement.requestFullscreen?.())?.catch?.(()=>{})};
   app.querySelectorAll('[data-chapter]').forEach(b=>b.onclick=()=>startChapter(+b.dataset.chapter));
   app.querySelectorAll('[data-lesson]').forEach(b=>b.onclick=()=>startLesson(+b.dataset.lesson));
@@ -545,6 +604,45 @@ function startReview(){
   const old=shuffle(Object.keys(S.srs).filter(id=>!due.includes(id))).slice(0,2);
   run('Wiederholung',[...due,...old].map(id=>({k:'card',id,dir:Math.random()<.5?'jd':'dj',old:old.includes(id)})));
 }
+function startHearSentences(){
+  const learned=LESSONS.map((_,li)=>li).filter(li=>LESSONS[li].sents.some((_,i)=>S.srs[`s:${li}:${i}`]));
+  const pool=(learned.length?learned:CHAPTERS[0].lessons).flatMap(li=>LESSONS[li].sents.map((s,i)=>({id:`s:${li}:${i}`,s})));
+  const allDe=LESSONS.flatMap(L=>L.sents.map(s=>s.de));
+  run('Hörtraining · Einzelsätze',shuffle(pool).slice(0,10).map(({id,s})=>({k:'hear',id,s,opts:shuffle([s.de,...shuffle(allDe.filter(d=>d!==s.de)).slice(0,3)])})));
+}
+function startHearDialogs(){
+  run('Hörtraining · Gespräche',shuffle([...DIALOGS.keys()]).slice(0,4).map(i=>({k:'dlg',i,opts:shuffle([DIALOGS[i].a,...DIALOGS[i].w])})));
+}
+function playBtns(attr){return `<div class="row center"><button class="btn" ${attr}>${ICON_SPK} Abspielen</button><button class="listen" ${attr} data-slow="1">${ICON_SLOW}<span>Langsam</span></button></div>`}
+function answer(st,act,opts,right,after){
+  act.innerHTML='<span class="hint">Wähle eine Antwort</span>';
+  st.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{
+    const ok=opts[+b.dataset.i]===right;
+    st.querySelectorAll('.opt').forEach((x,i)=>{x.disabled=true;if(opts[i]===right)x.classList.add('ok')});
+    if(!ok)b.classList.add('bad');
+    const fb=st.querySelector('.fb');fb.className='fb '+(ok?'ok-t':'bad-t');fb.textContent=ok?'Richtig!':'Nicht ganz. Hier ist, was gesagt wurde:';
+    st.querySelector('.reveal').innerHTML=after;st.querySelector('.reveal').hidden=false;
+    nextBtn(act);return ok;
+  });
+}
+function hear(st,act,it){
+  const jp=joinJP(it.s.t);
+  st.innerHTML=`<div class="eyebrow">Was wurde gesagt?</div>${playBtns(`data-say="${esc(jp)}"`)}
+    <div class="opts">${it.opts.map((o,i)=>`<button class="opt" data-i="${i}">${esc(o)}</button>`).join('')}</div>
+    <div class="fb" aria-live="polite"></div><div class="reveal box" hidden></div>`;
+  speak(jp);
+  answer(st,act,it.opts,it.s.de,`${sentHTML(it.s.t,true)}<div>${esc(it.s.de)}</div>${it.s.n?`<p class="note">${esc(it.s.n)}</p>`:''}`);
+  st.querySelectorAll('.opt').forEach(b=>{const f=b.onclick;b.onclick=()=>{record(it.id,it.opts[+b.dataset.i]===it.s.de);f()}});
+}
+function dlg(st,act,it){
+  const D=DIALOGS[it.i];
+  st.innerHTML=`<div class="eyebrow">Kleines Gespräch · ${D.lines.length} Sätze</div>${playBtns(`data-seq="${it.i}"`)}
+    <p class="de" style="margin:0"><strong>${esc(D.q)}</strong></p>
+    <div class="opts">${it.opts.map((o,i)=>`<button class="opt" data-i="${i}">${esc(o)}</button>`).join('')}</div>
+    <div class="fb" aria-live="polite"></div><div class="reveal box" hidden></div>`;
+  speakSeq(D.lines.map(l=>l[1]));
+  answer(st,act,it.opts,D.a,D.lines.map(([who,jp,de])=>`<div class="line"><span class="who">${who}</span><div><div class="jp">${esc(jp)}</div><div class="hint">${esc(de)}</div></div><button class="listen" data-say="${esc(jp)}" aria-label="Zeile anhören">${ICON_SPK}</button></div>`).join(''));
+}
 function startKata(){
   const weighted=KATA.flatMap(k=>Array(1+(S.kata[k[0]]||0)*2).fill(k));
   const pick=[];shuffle(weighted).forEach(k=>{if(pick.length<15&&!pick.includes(k))pick.push(k)});
@@ -565,7 +663,7 @@ function step(){
     <section class="stage"><div class="inner" id="stage"></div></section>
     <div class="actions" id="actions"></div>`;
   app.querySelector('#quit').onclick=()=>{finish();home()};
-  ({intro,mc,card,kata})[it.k](app.querySelector('#stage'),app.querySelector('#actions'),it);
+  ({intro,mc,card,kata,hear,dlg})[it.k](app.querySelector('#stage'),app.querySelector('#actions'),it);
 }
 function nextBtn(act){
   act.innerHTML='<button class="btn" id="next">Weiter</button>';
