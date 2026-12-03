@@ -1,0 +1,35 @@
+name: Audio aufnehmen
+
+on:
+  push:
+    branches: [main]
+    paths: ["public/index.html", "scripts/**", ".github/workflows/audio.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: audio
+  cancel-in-progress: false
+
+jobs:
+  audio:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install "edge-tts>=7,<8"
+      - run: node scripts/texts.mjs > texts.json
+      - run: python scripts/gen_audio.py texts.json public/audio
+      - name: Aufnahmen hochladen
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add public/audio
+          git diff --cached --quiet && exit 0
+          git commit -m "Audio-Aufnahmen aktualisieren"
+          git pull --rebase
+          git push

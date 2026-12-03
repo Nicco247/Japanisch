@@ -452,11 +452,20 @@ let voices=[];
 const loadVoices=()=>{try{voices=speechSynthesis.getVoices()}catch(e){}};
 const jaVoices=()=>voices.filter(v=>v.lang&&v.lang.replace('_','-').toLowerCase().startsWith('ja'));
 const jaVoice=()=>{const j=jaVoices();return j.find(v=>v.name===S.voice)||j[0]};
+/* ---- studio recordings (made by scripts/gen_audio.py); device voice is the fallback ---- */
+let AUDIO=new Set(),cur=null;
+fetch('audio/manifest.json').then(r=>r.ok?r.json():[]).then(a=>{AUDIO=new Set(a)}).catch(()=>{});
+// must match fnv() in scripts/texts.mjs
+const fnv=s=>{let h=0x811c9dc5;for(let i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,0x01000193)>>>0}return h.toString(16).padStart(8,'0')};
+const clip=(t,v,slow)=>{const f=fnv(v+'|'+t.replace(/[〜 ]/g,''))+(slow?'-s':'')+'.mp3';return AUDIO.has(f)?'audio/'+f:null};
+function stopAll(){if(cur){cur.pause();cur=null}try{if(speechSynthesis.speaking||speechSynthesis.pending)speechSynthesis.cancel()}catch(e){}}
+function playClips(urls,i=0){if(i>=urls.length)return;const a=new Audio(urls[i]);cur=a;a.onended=()=>{if(cur===a)setTimeout(()=>{if(cur===a)playClips(urls,i+1)},250)};a.play().catch(()=>{})}
 function speak(text,slow){
+  const c=clip(text,'n',slow);if(c){stopAll();playClips([c]);return null}
   if(!('speechSynthesis' in window))return null;
   if(!voices.length)loadVoices();
   // Chrome drops an utterance spoken right after cancel(), so only cancel when something is playing
-  if(speechSynthesis.speaking||speechSynthesis.pending)speechSynthesis.cancel();
+  stopAll();
   speechSynthesis.resume();
   const u=new SpeechSynthesisUtterance(text.replace(/〜/g,''));u.lang='ja-JP';u.rate=slow?.5:.85;
   const v=jaVoice();if(v)u.voice=v;
@@ -467,6 +476,8 @@ function testSound(m){
   loadVoices();
   const noJa='Auf deinem Gerät ist keine japanische Stimme installiert. Android: in den Einstellungen nach „Text-zu-Sprache“ suchen › Sprachdienste von Google › Zahnrad › Sprachdaten installieren › Japanisch. Windows: Einstellungen › Zeit und Sprache › Sprache › Japanisch hinzufügen (mit Sprachausgabe).';
   m.textContent='Teste …';
+  const c=clip('こんにちは、ニコさん','n');
+  if(c){stopAll();playClips([c]);m.textContent='Die App nutzt die Studio-Stimmen Nanami und Keita. Hörst du nichts, prüf Lautstärke und Bluetooth.';return}
   let started=false;const u=speak('こんにちは、ニコさん');
   u.onstart=()=>{started=true;m.textContent=jaVoice()?'Die Ausgabe läuft. Hörst du nichts, prüf Lautstärke und Bluetooth.':noJa};
   u.onerror=e=>{started=true;m.textContent='Fehler „'+e.error+'“. '+(jaVoice()?'Öffne die Seite in Chrome und teste nochmal.':noJa)};
@@ -480,7 +491,7 @@ function listen(btn){
   const out=btn.parentElement.nextElementSibling,targets=JSON.parse(btn.dataset.mic);
   if(!SR){out.textContent='Die Aussprache-Prüfung gibt es nur in Chrome.';return}
   if(rec){rec.abort();return}
-  try{speechSynthesis.cancel()}catch(e){}
+  stopAll();
   rec=new SR();rec.lang='ja-JP';rec.maxAlternatives=5;rec.interimResults=false;
   btn.classList.add('on');btn.lastChild.textContent='Ich höre zu …';out.textContent='';out.className='heard';
   rec.onresult=e=>{
@@ -506,8 +517,10 @@ const listenBtn=t=>`<button class="listen" data-say="${esc(t)}">${ICON_SPK}<span
 const ICON_SLOW='<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 16h14a4 4 0 0 0 0-8c-3 0-4 2-6 2S7 6 4 9"/><path d="M6 16v3M14 16v3"/></svg>';
 // Speak dialogue lines one after another; alternate pitch so the two speakers sound different
 function speakSeq(lines,slow){
+  const urls=lines.map((t,i)=>clip(t,i%2?'k':'n',slow));
+  stopAll();
+  if(urls.every(Boolean))return playClips(urls);
   if(!('speechSynthesis' in window))return;
-  if(speechSynthesis.speaking||speechSynthesis.pending)speechSynthesis.cancel();
   const v=jaVoice();
   // a second Japanese voice (if the device has one) for speaker B; otherwise only a mild pitch shift, strong shifts sound shrill when slow
   const others=jaVoices().filter(x=>x!==v),v2=others.find(x=>/ichiro|keita|male|男/i.test(x.name))||others[0];
