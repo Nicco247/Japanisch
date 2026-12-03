@@ -1,2 +1,5 @@
 [build]
   publish = "public"
+  # The app is published on GitHub Pages; Netlify only hosts the sync function.
+  # Exit code 0 skips the build, so app changes cost no Netlify credits.
+  ignore = "git diff --quiet $CACHED_COMMIT_REF $COMMIT_REF -- netlify/ netlify.toml package.json"

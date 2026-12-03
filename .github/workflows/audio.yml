@@ -1,21 +1,25 @@
-name: Audio aufnehmen
+name: Audio aufnehmen und veröffentlichen
 
 on:
   push:
     branches: [main]
-    paths: ["public/index.html", "scripts/**", ".github/workflows/audio.yml"]
   workflow_dispatch:
 
 permissions:
   contents: write
+  pages: write
+  id-token: write
 
 concurrency:
-  group: audio
+  group: pages
   cancel-in-progress: false
 
 jobs:
-  audio:
+  publish:
     runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -24,7 +28,7 @@ jobs:
       - run: pip install "edge-tts>=7,<8"
       - run: node scripts/texts.mjs > texts.json
       - run: python scripts/gen_audio.py texts.json public/audio
-      - name: Aufnahmen hochladen
+      - name: Neue Aufnahmen ins Repository
         run: |
           git config user.name "github-actions"
           git config user.email "github-actions@users.noreply.github.com"
@@ -33,3 +37,8 @@ jobs:
           git commit -m "Audio-Aufnahmen aktualisieren"
           git pull --rebase
           git push
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+      - id: deploy
+        uses: actions/deploy-pages@v4
