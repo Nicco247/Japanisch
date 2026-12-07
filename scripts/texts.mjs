@@ -32,7 +32,10 @@ for (const L of LESSONS) {
   }
   for (const s of L.sents) { both(joinJP(s.t)); tokens(s.t).forEach((t) => add(t, "n", false)); }
 }
-for (const D of DIALOGS) D.lines.forEach((l, i) => both(l[1], i % 2 ? "k" : "n"));
+for (const D of DIALOGS) {
+  D.lines.forEach((l) => both(l[1], l[0] === (D.m || "B") ? "k" : "n"));
+  if (D.v) tokens(D.v).forEach((t) => add(t, "n", false));
+}
 for (const [c] of KATA) add(c, "n", false);
 add("こんにちは、ニコさん", "n", false);
 

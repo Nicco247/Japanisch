@@ -65,6 +65,15 @@ button:focus-visible{outline:3px solid var(--sakura-deep);outline-offset:2px}
 .line{display:grid;grid-template-columns:auto 1fr auto;gap:10px;align-items:center;text-align:left;width:100%}
 .cat{display:flex;flex-direction:column;gap:2px;padding:10px 12px;border-radius:14px;font-size:.9rem;line-height:1.3}
 .cat small{font-weight:400;color:var(--muted)}
+.help{width:100%;text-align:left}
+.help summary{cursor:pointer;color:var(--sakura-deep);font-weight:500}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.chip{border:1px solid var(--line);background:var(--paper);border-radius:999px;padding:5px 11px;font-size:.88rem}
+.sentblock.left{align-items:flex-start;gap:2px}
+.sentblock.left .sent{justify-content:flex-start}
+.line .tok,.line .punct{font-size:1.1rem}
+.line .gloss{min-height:0}
+.sp{width:6px}
 .line+.line{border-top:1px solid var(--line);padding-top:8px}
 .who{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:var(--sakura);font-weight:700;font-size:.85rem}
 .opts .opt{overflow-wrap:anywhere}
@@ -327,63 +336,85 @@ const LESSONS=[
 // Listening dialogues: [speaker, Japanese, German]; a = right answer, w = wrong answers
 const DIALOGS=[
  {lines:[['A','しゅうまつは なにか よていが ありますか。','Hast du am Wochenende etwas vor?'],['B','どようびに ともだちと えいがを みます。','Am Samstag schaue ich mit einem Freund einen Film.'],['A','いいですね。なんの えいがですか。','Schön. Was für ein Film?'],['B','にほんの アニメです。','Ein japanischer Anime.']],
-  q:'Was macht B am Samstag?',a:'Mit einem Freund einen Anime schauen',w:['Ramen essen gehen','Nach Kyoto reisen','Arbeiten']},
+  v:'よてい|yotei|Plan / ともだち|tomodachi|Freund / えいが|eiga|Film / なんの|nan no|was für ein',q:'Was macht B am Samstag?',a:'Mit einem Freund einen Anime schauen',w:['Ramen essen gehen','Nach Kyoto reisen','Arbeiten']},
  {lines:[['A','あした いっしょに ラーメンを たべませんか。','Wollen wir morgen zusammen Ramen essen?'],['B','ざんねんですけど、あしたは ちょっと… しごとなんです。','Schade, morgen geht es leider nicht. Ich muss arbeiten.'],['A','じゃあ、どようびは どうですか。','Und wie wäre Samstag?'],['B','どようびなら だいじょうぶです。','Samstag passt.']],
-  q:'Wann gehen die beiden Ramen essen?',a:'Am Samstag',w:['Morgen','Heute Abend','Gar nicht']},
+  v:'あした|ashita|morgen / ざんねん|zannen|schade / しごと|shigoto|Arbeit / どようび|doyōbi|Samstag / だいじょうぶ|daijōbu|passt',q:'Wann gehen die beiden Ramen essen?',a:'Am Samstag',w:['Morgen','Heute Abend','Gar nicht']},
  {lines:[['A','にほんに いったことが ありますか。','Warst du schon mal in Japan?'],['B','いいえ、まだ ありません。でも らいねん いくつもりです。','Nein, noch nicht. Aber ich habe vor, nächstes Jahr hinzufahren.'],['A','どこに いきたいですか。','Wohin möchtest du?'],['B','きょうとで おてらを みたいです。','Ich möchte in Kyoto Tempel sehen.']],
-  q:'Was hat B vor?',a:'Nächstes Jahr nach Japan und in Kyoto Tempel sehen',w:['In Tokio einkaufen gehen','Japan noch einmal besuchen, weil es so schön war','Nie nach Japan fahren']},
+  v:'いったこと|itta koto|schon mal gewesen / まだ|mada|noch nicht / らいねん|rainen|nächstes Jahr / つもり|tsumori|vorhaben / おてら|o-tera|Tempel',q:'Was hat B vor?',a:'Nächstes Jahr nach Japan und in Kyoto Tempel sehen',w:['In Tokio einkaufen gehen','Japan noch einmal besuchen, weil es so schön war','Nie nach Japan fahren']},
  {lines:[['A','すしと ラーメン、どちらが すきですか。','Was magst du lieber, Sushi oder Ramen?'],['B','ラーメンの ほうが すきです。','Ich mag Ramen lieber.'],['A','へえ、わたしも ラーメンが いちばん すきです。','Oh, ich mag Ramen auch am liebsten.'],['B','じゃあ、こんど いっしょに たべましょう！','Dann lass uns mal zusammen essen gehen!']],
-  q:'Was mögen beide am liebsten?',a:'Ramen',w:['Sushi','Kaffee','Tempura']},
+  v:'どちら|dochira|welches / ほうが|hō ga|lieber / いちばん|ichiban|am meisten / こんど|kondo|nächstes Mal',q:'Was mögen beide am liebsten?',a:'Ramen',w:['Sushi','Kaffee','Tempura']},
  {lines:[['A','もしもし、いま なにを していますか。','Hallo, was machst du gerade?'],['B','いま えきで ともだちを まっています。','Ich warte gerade am Bahnhof auf einen Freund.'],['A','そうなんだ。じゃあ、また あとで。','Ach so. Dann bis später.']],
-  q:'Wo ist B gerade?',a:'Am Bahnhof',w:['Zu Hause','Im Café','Bei der Arbeit']},
+  v:'もしもし|moshimoshi|Hallo (am Telefon) / えき|eki|Bahnhof / まっています|matte imasu|warte gerade / あとで|ato de|später',q:'Wo ist B gerade?',a:'Am Bahnhof',w:['Zu Hause','Im Café','Bei der Arbeit']},
  {lines:[['A','すみません、ここに すわっても いいですか。','Entschuldigung, darf ich mich hier hinsetzen?'],['B','はい、どうぞ。','Ja, bitte.'],['A','しゃしんを とっても いいですか。','Darf ich ein Foto machen?'],['B','すみません、ここで しゃしんは ちょっと…','Tut mir leid, Fotos sind hier leider nicht erlaubt.']],
-  q:'Was ist nicht erlaubt?',a:'Fotos machen',w:['Sich hinsetzen','Essen','Laut sprechen']},
+  v:'すわっても|suwatte mo|darf ich mich setzen / どうぞ|dōzo|bitte sehr / しゃしん|shashin|Foto / とっても|totte mo|darf ich machen',q:'Was ist nicht erlaubt?',a:'Fotos machen',w:['Sich hinsetzen','Essen','Laut sprechen']},
  {lines:[['A','あした ひま？','Hast du morgen Zeit?'],['B','うん、ひまだよ。','Ja, hab ich.'],['A','えいが みに いかない？','Wollen wir ins Kino?'],['B','いいね、いこう！','Gute Idee, los!']],
-  q:'Was machen die beiden morgen?',a:'Ins Kino gehen',w:['Zusammen arbeiten','Japanisch lernen','Gar nichts, B hat keine Zeit']},
+  v:'ひま|hima|Zeit haben / えいが|eiga|Film / みに|mi ni|um zu sehen / いかない|ikanai|gehen wir nicht? / いこう|ikō|los, lass uns gehen',q:'Was machen die beiden morgen?',a:'Ins Kino gehen',w:['Zusammen arbeiten','Japanisch lernen','Gar nichts, B hat keine Zeit']},
  {lines:[['A','すみません、えきまで どうやって いけば いいですか。','Entschuldigung, wie komme ich am besten zum Bahnhof?'],['B','あそこを みぎです。あるいて ごふんです。','Dort drüben rechts. Zu Fuß sind es 5 Minuten.'],['A','ありがとうございます。','Vielen Dank.']],
-  q:'Wie weit ist es zum Bahnhof?',a:'5 Minuten zu Fuß',w:['5 Minuten mit dem Bus','Eine Stunde zu Fuß','Er ist direkt nebenan']},
+  v:'えきまで|eki made|bis zum Bahnhof / どうやって|dō yatte|wie / みぎ|migi|rechts / あるいて|aruite|zu Fuß / ごふん|gofun|5 Minuten',q:'Wie weit ist es zum Bahnhof?',a:'5 Minuten zu Fuß',w:['5 Minuten mit dem Bus','Eine Stunde zu Fuß','Er ist direkt nebenan']},
  {c:1,lines:[['A','しゅみは なんですか。','Was ist dein Hobby?'],['B','アニメを みることです。あなたは？','Anime schauen. Und du?'],['A','わたしは りょうりが すきです。','Ich koche gern.'],['B','へえ、すごいですね！','Oh, toll!']],
-  q:'Was ist das Hobby von A?',a:'Kochen',w:['Anime schauen','Lesen','Sport']},
+  v:'しゅみ|shumi|Hobby / みること|miru koto|das Schauen / りょうり|ryōri|Kochen / すごい|sugoi|toll',q:'Was ist das Hobby von A?',a:'Kochen',w:['Anime schauen','Lesen','Sport']},
  {c:1,lines:[['A','きょうは さむいですね。','Heute ist es kalt, oder?'],['B','そうですね。あしたは ゆきだと おもいます。','Ja. Ich glaube, morgen schneit es.'],['A','ほんとう？ ゆきは すきです！','Wirklich? Ich mag Schnee!']],
-  q:'Wie wird das Wetter morgen laut B?',a:'Es schneit',w:['Es wird heiß','Es regnet','Es wird sonnig']},
+  v:'さむい|samui|kalt / ゆき|yuki|Schnee / とおもいます|to omoimasu|glaube ich',q:'Wie wird das Wetter morgen laut B?',a:'Es schneit',w:['Es wird heiß','Es regnet','Es wird sonnig']},
  {c:1,lines:[['A','げんき ないね。だいじょうぶ？','Du wirkst schlapp. Alles okay?'],['B','うん、だいじょうぶ。しごとが いそがしいから、ちょっと つかれたんだ。','Ja, passt. Die Arbeit ist stressig, deshalb bin ich etwas müde.'],['A','そうなんだ。きょうは はやく ねてね。','Ach so. Geh heute früh schlafen.']],
-  q:'Warum ist B müde?',a:'Die Arbeit ist stressig',w:['B ist krank','Es war zu laut zum Schlafen','B hat zu viel Sport gemacht']},
+  v:'げんき|genki|munter / いそがしい|isogashii|stressig / つかれた|tsukareta|müde geworden / はやく|hayaku|früh / ねてね|nete ne|schlaf (bitte)',q:'Warum ist B müde?',a:'Die Arbeit ist stressig',w:['B ist krank','Es war zu laut zum Schlafen','B hat zu viel Sport gemacht']},
  {c:1,lines:[['A','にほんごが じょうずですね！','Dein Japanisch ist aber gut!'],['B','いえいえ、まだまだです。まいにち べんきょうしています。','Ach was, ich bin noch lange nicht so weit. Ich lerne jeden Tag.'],['A','どのくらい べんきょうしていますか。','Wie lange lernst du schon?'],['B','にねんくらいです。','Ungefähr zwei Jahre.']],
-  q:'Wie lange lernt B schon Japanisch?',a:'Etwa zwei Jahre',w:['Etwa zwei Monate','Seit einer Woche','Zehn Jahre']},
+  v:'じょうず|jōzu|gut / まだまだ|madamada|noch lange nicht / まいにち|mainichi|jeden Tag / どのくらい|dono kurai|wie lange / にねん|ninen|zwei Jahre',q:'Wie lange lernt B schon Japanisch?',a:'Etwa zwei Jahre',w:['Etwa zwei Monate','Seit einer Woche','Zehn Jahre']},
  {c:1,lines:[['A','とうきょうと おおさか、どちらが すきですか。','Was magst du lieber, Tokio oder Osaka?'],['B','おおさかの ほうが すきです。たべものが おいしいし、ひとが おもしろいです。','Ich mag Osaka lieber. Das Essen ist lecker, und die Leute sind lustig.'],['A','なるほど。わたしは とうきょうの ほうが すきです。','Verstehe. Ich mag Tokio lieber.']],
-  q:'Warum mag B Osaka lieber?',a:'Gutes Essen und lustige Leute',w:['Es ist günstiger','Es ist ruhiger','Wegen der Tempel']},
+  v:'どちら|dochira|welches / ほうが|hō ga|lieber / たべもの|tabemono|Essen / おいしい|oishii|lecker / おもしろい|omoshiroi|lustig',q:'Warum mag B Osaka lieber?',a:'Gutes Essen und lustige Leute',w:['Es ist günstiger','Es ist ruhiger','Wegen der Tempel']},
  {c:1,lines:[['A','この ペン、つかっても いい？','Darf ich den Stift benutzen?'],['B','うん、いいよ。','Ja, klar.'],['A','ありがとう。あ、まど あけても いい？ ちょっと あつい。','Danke. Ach, darf ich das Fenster aufmachen? Es ist etwas warm.'],['B','ごめん、ちょっと さむいから、だめ。','Sorry, mir ist kalt, lieber nicht.']],
-  q:'Was darf A nicht?',a:'Das Fenster öffnen',w:['Den Stift benutzen','Sich hinsetzen','Musik hören']},
+  v:'つかっても|tsukatte mo|darf ich benutzen / まど|mado|Fenster / あけても|akete mo|darf ich öffnen / だめ|dame|geht nicht',q:'Was darf A nicht?',a:'Das Fenster öffnen',w:['Den Stift benutzen','Sich hinsetzen','Musik hören']},
  {c:1,lines:[['A','こんばん なに する？','Was machst du heute Abend?'],['B','とくに よていは ないよ。','Nichts Besonderes.'],['A','じゃあ、カラオケ いかない？','Dann lass uns doch Karaoke gehen!'],['B','いいね！ でも わたし、うたが へたなんだ。','Gute Idee! Aber ich singe schlecht.'],['A','だいじょうぶ、わたしも！','Macht nichts, ich auch!']],
-  q:'Was sagt B über sich?',a:'B singt schlecht',w:['B hat keine Zeit','B mag kein Karaoke','B ist müde']},
+  v:'こんばん|konban|heute Abend / とくに|toku ni|besonders / カラオケ|karaoke|Karaoke / うた|uta|Singen / へた|heta|schlecht',q:'Was sagt B über sich?',a:'B singt schlecht',w:['B hat keine Zeit','B mag kein Karaoke','B ist müde']},
  {c:2,lines:[['A','いらっしゃいませ。ごちゅうもんは？','Willkommen. Was darf es sein?'],['B','コーヒーを ふたつ おねがいします。','Zwei Kaffee, bitte.'],['A','ホットと アイス、どちらが いいですか。','Heiß oder eisgekühlt?'],['B','ホットで おねがいします。','Heiß, bitte.']],
-  q:'Was bestellt B?',a:'Zwei heiße Kaffee',w:['Zwei Eiskaffee','Einen heißen Kaffee','Zwei Tee']},
+  v:'ごちゅうもん|go-chūmon|Bestellung / ふたつ|futatsu|zwei Stück / ホット|hotto|heiß / アイス|aisu|eisgekühlt',q:'Was bestellt B?',a:'Zwei heiße Kaffee',w:['Zwei Eiskaffee','Einen heißen Kaffee','Zwei Tee']},
  {c:2,lines:[['A','すみません、このへんに コンビニは ありますか。','Entschuldigung, gibt es hier in der Nähe einen Konbini?'],['B','すみません、もういちど おねがいします。','Entschuldigung, noch einmal bitte.'],['A','コンビニは ありますか。','Gibt es einen Konbini?'],['B','ああ、はい。あの えきの まえに あります。','Ah, ja. Vor dem Bahnhof dort.']],
-  q:'Wo ist der Konbini?',a:'Vor dem Bahnhof',w:['Hinter dem Bahnhof','Es gibt keinen','Neben dem Café']},
+  v:'このへん|kono hen|hier in der Nähe / コンビニ|konbini|24-Stunden-Laden / もういちど|mō ichido|noch einmal / まえ|mae|vor',q:'Wo ist der Konbini?',a:'Vor dem Bahnhof',w:['Hinter dem Bahnhof','Es gibt keinen','Neben dem Café']},
  {c:2,lines:[['A','どうしましたか。','Was fehlt Ihnen?'],['B','あたまが いたいです。きのうから ねつも あります。','Ich habe Kopfschmerzen. Seit gestern habe ich auch Fieber.'],['A','そうですか。くすりを だしますね。','Ich verstehe. Ich gebe Ihnen ein Medikament.']],
-  q:'Seit wann hat B Fieber?',a:'Seit gestern',w:['Seit heute Morgen','Seit einer Woche','B hat kein Fieber']},
+  v:'どうしましたか|dō shimashita ka|was fehlt Ihnen? / あたま|atama|Kopf / いたい|itai|tut weh / ねつ|netsu|Fieber / くすり|kusuri|Medikament',q:'Seit wann hat B Fieber?',a:'Seit gestern',w:['Seit heute Morgen','Seit einer Woche','B hat kein Fieber']},
  {c:2,lines:[['A','すみません、この でんしゃは しんじゅくに いきますか。','Entschuldigung, fährt dieser Zug nach Shinjuku?'],['B','いいえ、いきません。つぎの でんしゃに のってください。','Nein. Nehmen Sie bitte den nächsten Zug.'],['A','わかりました。ありがとうございます。','Verstanden, vielen Dank.']],
-  q:'Was soll A tun?',a:'Den nächsten Zug nehmen',w:['In diesen Zug einsteigen','Zu Fuß gehen','Ein Taxi nehmen']},
+  v:'でんしゃ|densha|Zug / しんじゅく|Shinjuku|Shinjuku / つぎの|tsugi no|nächste / のって|notte|einsteigen',q:'Was soll A tun?',a:'Den nächsten Zug nehmen',w:['In diesen Zug einsteigen','Zu Fuß gehen','Ein Taxi nehmen']},
  {c:2,lines:[['A','これ、いくらですか。','Was kostet das?'],['B','せんえんです。','1000 Yen.'],['A','ちょっと たかいですね。もうすこし やすいのは ありますか。','Etwas teuer. Haben Sie etwas Günstigeres?'],['B','はい、こちらは ごひゃくえんです。','Ja, das hier kostet 500 Yen.']],
-  q:'Was kostet die günstigere Ware?',a:'500 Yen',w:['1000 Yen','100 Yen','5000 Yen']},
+  v:'いくら|ikura|wie viel / せんえん|sen en|1000 Yen / たかい|takai|teuer / やすい|yasui|günstig / ごひゃくえん|gohyaku en|500 Yen',q:'Was kostet die günstigere Ware?',a:'500 Yen',w:['1000 Yen','100 Yen','5000 Yen']},
  {c:2,lines:[['A','すみません、これは なんですか。','Entschuldigung, was ist das?'],['B','とりにくの からあげです。','Frittiertes Hähnchen, Karaage.'],['A','じゃあ、これを ひとつ ください。それから ビールも。','Dann einmal das, bitte. Und dazu ein Bier.']],
-  q:'Was bestellt A?',a:'Einmal Karaage und ein Bier',w:['Zweimal Karaage','Nur ein Bier','Ramen und Tee']},
+  v:'とりにく|toriniku|Hähnchen / からあげ|karaage|frittiert / ひとつ|hitotsu|einmal / ビール|bīru|Bier',q:'Was bestellt A?',a:'Einmal Karaage und ein Bier',w:['Zweimal Karaage','Nur ein Bier','Ramen und Tee']},
  {c:2,lines:[['A','すみません、えいごが はなせますか。','Entschuldigung, sprechen Sie Englisch?'],['B','すこしだけ… でも にほんごで だいじょうぶですよ。ゆっくり はなしますね。','Nur ein bisschen … Aber auf Japanisch geht auch. Ich spreche langsam.']],
-  q:'Was schlägt B vor?',a:'Langsam auf Japanisch zu reden',w:['Nur Englisch zu reden','Einen Übersetzer zu holen','Alles aufzuschreiben']},
+  v:'えいご|eigo|Englisch / はなせますか|hanasemasu ka|können Sie sprechen? / すこしだけ|sukoshi dake|nur ein bisschen / ゆっくり|yukkuri|langsam',q:'Was schlägt B vor?',a:'Langsam auf Japanisch zu reden',w:['Nur Englisch zu reden','Einen Übersetzer zu holen','Alles aufzuschreiben']},
  {c:3,lines:[['A','なっとうを たべたことが ありますか。','Hast du schon mal Natto gegessen?'],['B','はい、いちど あります。でも ちょっと にがてです。','Ja, einmal. Aber ich mag es nicht so.'],['A','わたしもです。においが すごいですよね。','Ich auch. Der Geruch ist heftig, oder?']],
-  q:'Wie findet B Natto?',a:'Nicht so gut',w:['Lecker','B hat es nie probiert','B isst es jeden Tag']},
+  v:'なっとう|nattō|Natto (Sojabohnen) / いちど|ichido|einmal / にがて|nigate|mag ich nicht / におい|nioi|Geruch',q:'Wie findet B Natto?',a:'Nicht so gut',w:['Lecker','B hat es nie probiert','B isst es jeden Tag']},
  {c:3,lines:[['A','はじめまして、となりに ひっこしてきた ニコです。','Hallo, ich bin Nico, ich bin nebenan eingezogen.'],['B','あ、はじめまして。たなかです。','Ah, hallo. Ich bin Tanaka.'],['A','これ、ドイツの おかしです。どうぞ。','Das sind Süßigkeiten aus Deutschland. Bitte schön.'],['B','わあ、ありがとうございます！','Oh, vielen Dank!']],
-  q:'Was bringt Nico mit?',a:'Süßigkeiten aus Deutschland',w:['Blumen','Bier','Nichts']},
+  m:'A',v:'となり|tonari|nebenan / ひっこしてきた|hikkoshite kita|bin eingezogen / おかし|okashi|Süßigkeiten / どうぞ|dōzo|bitte schön',q:'Was bringt Nico mit?',a:'Süßigkeiten aus Deutschland',w:['Blumen','Bier','Nichts']},
  {c:3,lines:[['A','なんじに あいましょうか。','Um wie viel Uhr treffen wir uns?'],['B','ろくじは どうですか。','Wie wäre 6 Uhr?'],['A','ちょっと はやいですね。しちじは？','Etwas früh. Und 7 Uhr?'],['B','いいですよ。じゃあ、しちじに えきで。','Okay. Dann um 7 am Bahnhof.']],
-  q:'Wann und wo treffen sie sich?',a:'Um 7 Uhr am Bahnhof',w:['Um 6 Uhr am Bahnhof','Um 7 Uhr im Café','Um 6 Uhr im Restaurant']},
+  v:'なんじ|nanji|wie viel Uhr / あいましょう|aimashō|treffen wir uns / ろくじ|rokuji|6 Uhr / しちじ|shichiji|7 Uhr',q:'Wann und wo treffen sie sich?',a:'Um 7 Uhr am Bahnhof',w:['Um 6 Uhr am Bahnhof','Um 7 Uhr im Café','Um 6 Uhr im Restaurant']},
  {c:3,lines:[['A','しゅうまつ、うみに いかない？','Wollen wir am Wochenende ans Meer?'],['B','いいね！ でも てんきよほうは あめだよ。','Gute Idee! Aber laut Wetterbericht regnet es.'],['A','えー、ざんねん。じゃあ、えいがに しよう。','Oh nein, schade. Dann lass uns ins Kino gehen.']],
-  q:'Was machen sie stattdessen?',a:'Ins Kino gehen',w:['Ans Meer fahren','Zu Hause bleiben','Shoppen gehen']},
+  v:'うみ|umi|Meer / てんきよほう|tenki yohō|Wetterbericht / あめ|ame|Regen / しよう|shiyō|lass uns machen',q:'Was machen sie stattdessen?',a:'Ins Kino gehen',w:['Ans Meer fahren','Zu Hause bleiben','Shoppen gehen']},
  {c:3,lines:[['A','おしごとは なにを していますか。','Was arbeitest du?'],['B','エンジニアです。あなたは？','Ich bin Ingenieur. Und du?'],['A','わたしは かんごしです。びょういんで はたらいています。','Ich bin Krankenpflegerin. Ich arbeite im Krankenhaus.']],
-  q:'Wo arbeitet A?',a:'Im Krankenhaus',w:['In einer Bank','In einer Schule','Als Ingenieur im Büro']},
+  v:'しごと|shigoto|Arbeit / エンジニア|enjinia|Ingenieur / かんごし|kangoshi|Krankenpfleger(in) / びょういん|byōin|Krankenhaus',q:'Wo arbeitet A?',a:'Im Krankenhaus',w:['In einer Bank','In einer Schule','Als Ingenieur im Büro']},
  {c:3,lines:[['A','きょうだいは いますか。','Hast du Geschwister?'],['B','はい、あにが ひとり います。','Ja, einen älteren Bruder.'],['A','そうなんだ。わたしは ひとりっこです。','Ach so. Ich bin Einzelkind.']],
-  q:'Was erzählt B?',a:'B hat einen älteren Bruder',w:['B ist Einzelkind','B hat eine Schwester','B hat zwei Brüder']}
+  v:'きょうだい|kyōdai|Geschwister / あに|ani|älterer Bruder / ひとり|hitori|eine Person / ひとりっこ|hitorikko|Einzelkind',q:'Was erzählt B?',a:'B hat einen älteren Bruder',w:['B ist Einzelkind','B hat eine Schwester','B hat zwei Brüder']},
+ {c:4,v:'チェックイン|chekku in|Einchecken / よやく|yoyaku|Reservierung / へや|heya|Zimmer / ごかい|gokai|5. Stock / ちょうしょく|chōshoku|Frühstück / から|kara|ab',lines:[['A','いらっしゃいませ。チェックインですか。','Willkommen. Möchten Sie einchecken?'],['B','はい、ニコです。よやく しています。','Ja, ich bin Nico. Ich habe reserviert.'],['A','ありがとうございます。おへやは ごかいです。','Danke. Ihr Zimmer ist im 5. Stock.'],['B','ちょうしょくは なんじからですか。','Ab wann gibt es Frühstück?'],['A','しちじからです。','Ab 7 Uhr.']],
+  q:'Ab wann gibt es Frühstück?',a:'Ab 7 Uhr',w:['Ab 5 Uhr','Ab 6 Uhr','Es gibt kein Frühstück']},
+ {c:4,v:'ふくろ|fukuro|Tüte / いりますか|irimasu ka|brauchen Sie? / おべんとう|o-bentō|Lunchbox / あたためますか|atatamemasu ka|aufwärmen?',lines:[['A','ふくろは いりますか。','Brauchen Sie eine Tüte?'],['B','いいえ、だいじょうぶです。','Nein, passt so.'],['A','おべんとう、あたためますか。','Soll ich das Bento aufwärmen?'],['B','はい、おねがいします。','Ja, bitte.']],
+  q:'Was möchte B?',a:'Das Bento aufgewärmt, aber keine Tüte',w:['Eine Tüte, aber nicht aufwärmen','Tüte und aufwärmen','Weder Tüte noch aufwärmen']},
+ {c:4,m:'A',v:'トイレ|toire|Toilette / どこ|doko|wo / あそこ|asoko|dort drüben / かいだん|kaidan|Treppe / よこ|yoko|neben',lines:[['A','すみません、トイレは どこですか。','Entschuldigung, wo ist die Toilette?'],['B','あそこの かいだんの よこです。','Neben der Treppe dort drüben.'],['A','ありがとうございます。','Vielen Dank.']],
+  q:'Wo ist die Toilette?',a:'Neben der Treppe',w:['Im ersten Stock','Neben dem Eingang','Es gibt keine']},
+ {c:4,v:'なんめいさま|nanmei-sama|wie viele Personen / ふたり|futari|zwei Personen / たばこ|tabako|Zigarette / すいますか|suimasu ka|rauchen Sie? / こちらへ|kochira e|hier entlang',lines:[['A','いらっしゃいませ。なんめいさまですか。','Willkommen. Wie viele Personen?'],['B','ふたりです。','Zwei.'],['A','おたばこは すいますか。','Rauchen Sie?'],['B','いいえ、すいません。','Nein, ich rauche nicht.'],['A','では、こちらへ どうぞ。','Dann hier entlang, bitte.']],
+  q:'Wie viele Personen sind es?',a:'Zwei',w:['Eine','Drei','Vier']},
+ {c:4,m:'A',v:'まで|made|bis / いくら|ikura|wie viel / ひとり|hitori|pro Person / せんにひゃくえん|sen nihyaku en|1200 Yen / きっぷ|kippu|Ticket / にまい|nimai|zwei Stück',lines:[['A','すみません、きょうとまで いくらですか。','Entschuldigung, was kostet es bis Kyoto?'],['B','ひとり せんにひゃくえんです。','1200 Yen pro Person.'],['A','じゃあ、きっぷを にまい ください。','Dann zwei Tickets, bitte.']],
+  q:'Wie viele Tickets kauft A?',a:'Zwei',w:['Eins','Drei','Keins']},
+ {c:4,v:'そと|soto|draußen / あめ|ame|Regen / かさ|kasa|Regenschirm / もっていません|motte imasen|habe nicht dabei / つかって|tsukatte|benutz',lines:[['A','そとは あめですよ。','Draußen regnet es übrigens.'],['B','え、かさを もっていません。','Oh, ich habe keinen Regenschirm dabei.'],['A','これ、つかってください。','Nimm doch den hier.'],['B','ほんとうに？ ありがとうございます！','Wirklich? Vielen Dank!']],
+  q:'Was bekommt B?',a:'Einen Regenschirm',w:['Eine Jacke','Ein Taxi','Nichts']},
+ {c:4,v:'おひる|o-hiru|Mittagessen / もう|mō|schon / まだ|mada|noch nicht / そば|soba|Buchweizennudeln / たべに|tabe ni|zum Essen',lines:[['A','おひる、もう たべましたか。','Hast du schon zu Mittag gegessen?'],['B','まだです。','Noch nicht.'],['A','じゃあ、いっしょに そばを たべに いきませんか。','Wollen wir dann zusammen Soba essen gehen?'],['B','いいですね。いきましょう！','Gute Idee, los!']],
+  q:'Was gehen die beiden essen?',a:'Soba-Nudeln',w:['Ramen','Sushi','Gar nichts']},
+ {c:4,m:'A',v:'シャツ|shatsu|Hemd / もっと|motto|noch / おおきい|ōkii|groß / サイズ|saizu|Größe / しちゃく|shichaku|Anprobe',lines:[['A','すみません、このシャツ、もっと おおきい サイズは ありますか。','Entschuldigung, gibt es dieses Hemd eine Nummer größer?'],['B','はい、エルが あります。しちゃく しますか。','Ja, in L. Möchten Sie es anprobieren?'],['A','はい、おねがいします。','Ja, gern.']],
+  q:'Was möchte A?',a:'Das Hemd eine Nummer größer anprobieren',w:['Das Hemd in einer anderen Farbe','Das Geld zurück','Ein kleineres Hemd']},
+ {c:4,v:'きょうから|kyō kara|ab heute / はたらく|hataraku|arbeiten / から きました|kara kimashita|komme aus / いってみたい|itte mitai|möchte mal hin',lines:[['A','はじめまして。きょうから はたらく やまだです。','Hallo, ich bin Yamada und arbeite ab heute hier.'],['B','ニコです。ドイツから きました。よろしく おねがいします。','Ich bin Nico und komme aus Deutschland. Freut mich.'],['A','ドイツ！ いちど いってみたいです。','Deutschland! Da möchte ich mal hin.']],
+  q:'Woher kommt B?',a:'Aus Deutschland',w:['Aus Japan','Aus Amerika','Aus Österreich']},
+ {c:4,m:'A',v:'もしもし|moshimoshi|Hallo (am Telefon) / でんしゃ|densha|Zug / おくれています|okurete imasu|hat Verspätung / なんぷん|nanpun|wie viele Minuten / じゅっぷん|juppun|10 Minuten / きをつけて|ki o tsukete|pass auf dich auf',lines:[['A','もしもし、すみません。でんしゃが おくれています。','Hallo, entschuldige. Mein Zug hat Verspätung.'],['B','そうですか。なんぷん ぐらい おくれますか。','Ach so. Wie viele Minuten ungefähr?'],['A','じゅっぷん ぐらいです。','Ungefähr zehn Minuten.'],['B','わかりました。きをつけて きてください。','Okay. Komm gut her.']],
+  q:'Wie viel später kommt A?',a:'Etwa 10 Minuten',w:['Etwa 5 Minuten','Eine Stunde','Gar nicht']}
 ];
-const CATALOGS=['Grundlagen','Freizeit und Freunde','Unterwegs in Japan','Leute kennenlernen'];
+const CATALOGS=['Grundlagen','Freizeit und Freunde','Unterwegs in Japan','Leute kennenlernen','Erste Tage in Japan'];
+// voice per speaker: the male speaker (D.m, default B) gets Keita
+const lineVoice=(D,who)=>who===(D.m||'B')?'k':'n';
 // Chapters group lessons by index; lesson indexes must never change, saved progress uses them.
 const CHAPTERS=[
  {title:'Kapitel 1',name:'Ins Gespräch kommen',lessons:[0,1,2,3,4]},
@@ -460,8 +491,8 @@ const fnv=s=>{let h=0x811c9dc5;for(let i=0;i<s.length;i++){h^=s.charCodeAt(i);h=
 const clip=(t,v,slow)=>{const f=fnv(v+'|'+t.replace(/[〜 ]/g,''))+(slow?'-s':'')+'.mp3';return AUDIO.has(f)?'audio/'+f:null};
 function stopAll(){if(cur){cur.pause();cur=null}try{if(speechSynthesis.speaking||speechSynthesis.pending)speechSynthesis.cancel()}catch(e){}}
 function playClips(urls,i=0){if(i>=urls.length)return;const a=new Audio(urls[i]);cur=a;a.onended=()=>{if(cur===a)setTimeout(()=>{if(cur===a)playClips(urls,i+1)},250)};a.play().catch(()=>{})}
-function speak(text,slow){
-  const c=clip(text,'n',slow);if(c){stopAll();playClips([c]);return null}
+function speak(text,slow,vo='n'){
+  const c=clip(text,vo,slow)||clip(text,'n',slow);if(c){stopAll();playClips([c]);return null}
   if(!('speechSynthesis' in window))return null;
   if(!voices.length)loadVoices();
   // Chrome drops an utterance spoken right after cancel(), so only cancel when something is playing
@@ -516,8 +547,9 @@ const ICON_MIC='<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stro
 const listenBtn=t=>`<button class="listen" data-say="${esc(t)}">${ICON_SPK}<span>Anhören</span></button><button class="listen" data-say="${esc(t)}" data-slow="1" aria-label="Langsam anhören">${ICON_SLOW}<span>Langsam</span></button>`;
 const ICON_SLOW='<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 16h14a4 4 0 0 0 0-8c-3 0-4 2-6 2S7 6 4 9"/><path d="M6 16v3M14 16v3"/></svg>';
 // Speak dialogue lines one after another; alternate pitch so the two speakers sound different
-function speakSeq(lines,slow){
-  const urls=lines.map((t,i)=>clip(t,i%2?'k':'n',slow));
+function speakSeq(D,slow){
+  const lines=D.lines.map(l=>l[1]),male=D.lines.map(l=>lineVoice(D,l[0])==='k');
+  const urls=D.lines.map(([who,t])=>clip(t,lineVoice(D,who),slow));
   stopAll();
   if(urls.every(Boolean))return playClips(urls);
   if(!('speechSynthesis' in window))return;
@@ -525,7 +557,7 @@ function speakSeq(lines,slow){
   // a second Japanese voice (if the device has one) for speaker B; otherwise only a mild pitch shift, strong shifts sound shrill when slow
   const others=jaVoices().filter(x=>x!==v),v2=others.find(x=>/ichiro|keita|male|男/i.test(x.name))||others[0];
   lines.forEach((t,i)=>{const u=new SpeechSynthesisUtterance(t.replace(/ /g,''));u.lang='ja-JP';u.rate=slow?.55:.85;
-    if(i%2&&v2){u.voice=v2;u.pitch=1}else{if(v)u.voice=v;u.pitch=i%2?(slow?1.05:1.12):.92}
+    if(male[i]&&v2){u.voice=v2;u.pitch=1}else{if(v)u.voice=v;u.pitch=male[i]?(slow?1.05:1.12):.92}
     speechSynthesis.speak(u)});
 }
 function controls(say,targets){
@@ -544,8 +576,8 @@ const wordTargets=w=>w.j.startsWith('〜')?null:[w.j,w.k].filter(Boolean);
 
 const app=document.getElementById('app');
 app.addEventListener('click',e=>{
-  const say=e.target.closest('[data-say]');if(say)speak(say.dataset.say,!!say.dataset.slow);
-  const seq=e.target.closest('[data-seq]');if(seq)speakSeq(DIALOGS[+seq.dataset.seq].lines.map(l=>l[1]),!!seq.dataset.slow);
+  const say=e.target.closest('[data-say]');if(say)speak(say.dataset.say,!!say.dataset.slow,say.dataset.v||'n');
+  const seq=e.target.closest('[data-seq]');if(seq)speakSeq(DIALOGS[+seq.dataset.seq],!!seq.dataset.slow);
   const mic=e.target.closest('[data-mic]');if(mic)listen(mic);
   const t=e.target.closest('.tok');
   if(t){t.closest('.sentblock').querySelector('.gloss').textContent=`${t.dataset.j} · ${t.dataset.r} · ${t.dataset.d}`;speak(t.dataset.j)}
@@ -704,13 +736,27 @@ function hear(st,act,it){
 function dlg(st,act,it){
   const D=DIALOGS[it.i];
   st.innerHTML=`<div class="eyebrow">Kleines Gespräch · ${D.lines.length} Sätze</div>${playBtns(`data-seq="${it.i}"`)}
+    ${D.v?`<details class="help"><summary>Wörterhilfe</summary><div class="chips">${toks(D.v).map(x=>`<button class="chip" data-say="${esc(x.j)}"><b class="jp">${x.j}</b> ${esc(x.r)} · ${esc(x.d)}</button>`).join('')}</div></details>`:''}
     <p class="de" style="margin:0"><strong>${esc(D.q)}</strong></p>
     <div class="opts">${it.opts.map((o,i)=>`<button class="opt" data-i="${i}">${esc(o)}</button>`).join('')}</div>
     <div class="fb" aria-live="polite"></div><div class="reveal box" hidden></div>`;
-  speakSeq(D.lines.map(l=>l[1]));
+  speakSeq(D);
   S.dlgSeen=S.dlgSeen||{};
-  answer(st,act,it.opts,D.a,D.lines.map(([who,jp,de])=>`<div class="line"><span class="who">${who}</span><div><div class="jp">${esc(jp)}</div><div class="hint">${esc(de)}</div></div><button class="listen" data-say="${esc(jp)}" aria-label="Zeile anhören">${ICON_SPK}</button></div>`).join(''));
+  answer(st,act,it.opts,D.a,D.lines.map(([who,jp,de])=>`<div class="line"><span class="who">${who}</span><div class="sentblock left"><div class="sent">${segment(jp)}</div><div class="gloss" aria-live="polite"></div><div class="hint">${esc(de)}</div></div><button class="listen" data-say="${esc(jp)}" data-v="${lineVoice(D,who)}" aria-label="Zeile anhören">${ICON_SPK}</button></div>`).join(''));
   st.querySelectorAll('.opt').forEach(b=>{const f=b.onclick;b.onclick=()=>{if(!it.again){session.first++;if(it.opts[+b.dataset.i]===D.a)session.firstOk++}S.dlgSeen[it.i]=(S.dlgSeen[it.i]||0)+1;save();f()}});
+}
+// Splits a dialog line into tappable words: longest known word first (from lessons and word help), the rest stays plain.
+// shortcut: greedy matching can split a word wrongly when a shorter known word hides inside it; fine for help on tap.
+let DICT=null;
+function segment(line){
+  if(!DICT){DICT=new Map();const add=t=>toks(t).forEach(x=>{if(x.r&&!DICT.has(x.j))DICT.set(x.j,x)});
+    LESSONS.forEach(L=>{L.words.forEach(w=>{const j=w.j.replace(/[〜？]/g,'');if(j&&!DICT.has(j))DICT.set(j,{j,r:w.r.replace(/[~?]/g,''),d:w.d});if(w.ex)add(w.ex.t)});L.sents.forEach(s=>add(s.t))});
+    DIALOGS.forEach(D=>{if(D.v)add(D.v)})}
+  return line.split(' ').map(chunk=>{let out='',plain='',i=0;
+    while(i<chunk.length){let hit=null;for(let k=Math.min(12,chunk.length-i);k>0;k--){const x=DICT.get(chunk.slice(i,i+k));if(x){hit=x;break}}
+      if(hit){out+=(plain?`<span class="punct">${plain}</span>`:'')+`<button class="tok" data-j="${esc(hit.j)}" data-r="${esc(hit.r)}" data-d="${esc(hit.d)}">${hit.j}</button>`;plain='';i+=hit.j.length}
+      else plain+=chunk[i++]}
+    return out+(plain?`<span class="punct">${plain}</span>`:'')}).join('<span class="sp"></span>');
 }
 function startKata(){
   const weighted=KATA.flatMap(k=>Array(1+(S.kata[k[0]]||0)*2).fill(k));
