@@ -28,13 +28,13 @@ const both = (text, voice = "n") => { add(text, voice, false); add(text, voice, 
 for (const L of LESSONS) {
   for (const w of L.words) {
     both(w.j);
-    if (w.ex) { both(joinJP(w.ex.t)); tokens(w.ex.t).forEach((t) => add(t, "n", false)); }
+    if (w.ex) { both(joinJP(w.ex.t)); tokens(w.ex.t).forEach((t) => both(t)); }
   }
-  for (const s of L.sents) { both(joinJP(s.t)); tokens(s.t).forEach((t) => add(t, "n", false)); }
+  for (const s of L.sents) { both(joinJP(s.t)); tokens(s.t).forEach((t) => both(t)); }
 }
 for (const D of DIALOGS) {
   D.lines.forEach((l) => both(l[1], l[0] === (D.m || "B") ? "k" : "n"));
-  if (D.v) tokens(D.v).forEach((t) => add(t, "n", false));
+  if (D.v) tokens(D.v).forEach((t) => both(t));
 }
 for (const [c] of KATA) add(c, "n", false);
 add("こんにちは、ニコさん", "n", false);
