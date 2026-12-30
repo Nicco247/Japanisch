@@ -1,0 +1,2558 @@
+[
+ {
+  "file": "ceddb399.mp3",
+  "text": "こんにちは",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "2e99fb60.mp3",
+  "text": "こんにちは",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "0a6b4943.mp3",
+  "text": "heißt: Hallo",
+  "voice": "de-DE-KatjaNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "4b374d1a.mp3",
+  "text": "おはようございます",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "8d4afd93.mp3",
+  "text": "おはようございます",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "f0d1c0d8.mp3",
+  "text": "heißt: Guten Morgen",
+  "voice": "de-DE-KatjaNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "e7a15ef4.mp3",
+  "text": "おやすみ",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "a3a3fc2f.mp3",
+  "text": "おやすみ",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "d006d000.mp3",
+  "text": "heißt: Gute Nacht",
+  "voice": "de-DE-KatjaNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "0ade74e8.mp3",
+  "text": "ありがとう",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "c78a93c1.mp3",
+  "text": "ありがとう",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "2aecdce0.mp3",
+  "text": "heißt: Danke",
+  "voice": "de-DE-KatjaNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "0e276375.mp3",
+  "text": "ごめんね",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "11d8356a.mp3",
+  "text": "ごめんね",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "60df6879.mp3",
+  "text": "heißt: Entschuldigung",
+  "voice": "de-DE-KatjaNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "b01bcebe.mp3",
+  "text": "バイバイ",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "e332f9a9.mp3",
+  "text": "バイバイ",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "32c8f8cf.mp3",
+  "text": "heißt: Tschüss",
+  "voice": "de-DE-KatjaNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "e03facc5.mp3",
+  "text": "はい",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "65080072.mp3",
+  "text": "はい",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "76479540.mp3",
+  "text": "heißt: Ja",
+  "voice": "de-DE-KatjaNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "63cfdc82.mp3",
+  "text": "いいえ",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "ff4c6603.mp3",
+  "text": "いいえ",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "fd9547f7.mp3",
+  "text": "heißt: Nein",
+  "voice": "de-DE-KatjaNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "a67c3d51.mp3",
+  "text": "キアナです",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "1d45ca44.mp3",
+  "text": "キアナです",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "fa283882.mp3",
+  "text": "heißt: Ich bin Kiana",
+  "voice": "de-DE-KatjaNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "26863af8.mp3",
+  "text": "キキです",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "388fe98f.mp3",
+  "text": "キキです",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "77ae4bb8.mp3",
+  "text": "heißt: Ich bin Kiki",
+  "voice": "de-DE-KatjaNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "f6e16112.mp3",
+  "text": "なまえはキアナです",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "88b65bfb.mp3",
+  "text": "なまえはキアナです",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "806a6e7d.mp3",
+  "text": "heißt: Mein Name ist Kiana",
+  "voice": "de-DE-KatjaNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "cac4149a.mp3",
+  "text": "おなまえは?",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "c11d4315.mp3",
+  "text": "おなまえは?",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "98e4e4af.mp3",
+  "text": "heißt: Wie heißt du?",
+  "voice": "de-DE-KatjaNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "b5475e03.mp3",
+  "text": "はじめまして",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "fb1c6a64.mp3",
+  "text": "はじめまして",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "efeb1719.mp3",
+  "text": "heißt: Schön, dich kennenzulernen",
+  "voice": "de-DE-KatjaNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "8b8debca.mp3",
+  "text": "よろしくね",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "a7c7494f.mp3",
+  "text": "よろしくね",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "cc44f3e7.mp3",
+  "text": "heißt: Auf gute Freundschaft",
+  "voice": "de-DE-KatjaNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "8b03aeef.mp3",
+  "text": "ななさいです",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "9eee5c54.mp3",
+  "text": "ななさいです",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "4498879d.mp3",
+  "text": "heißt: Ich bin sieben Jahre alt",
+  "voice": "de-DE-KatjaNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "ca5fa42e.mp3",
+  "text": "おんなのこです",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "bd90d553.mp3",
+  "text": "おんなのこです",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "94e1fb5b.mp3",
+  "text": "heißt: Ich bin ein Mädchen",
+  "voice": "de-DE-KatjaNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "7d5d2879.mp3",
+  "text": "ドイツからです",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "a4dedb44.mp3",
+  "text": "ドイツからです",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "06658522.mp3",
+  "text": "heißt: Ich komme aus Deutschland",
+  "voice": "de-DE-KatjaNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "0f739f0c.mp3",
+  "text": "げんきです",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "8ec8e321.mp3",
+  "text": "げんきです",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "de5b6fa5.mp3",
+  "text": "heißt: Mir geht es gut",
+  "voice": "de-DE-KatjaNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "b03ab135.mp3",
+  "text": "ねむいです",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "7a837604.mp3",
+  "text": "ねむいです",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "a903e766.mp3",
+  "text": "heißt: Ich bin müde",
+  "voice": "de-DE-KatjaNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "1f839d03.mp3",
+  "text": "うれしいです",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "1c54b79c.mp3",
+  "text": "うれしいです",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "8171ecbd.mp3",
+  "text": "heißt: Ich freue mich",
+  "voice": "de-DE-KatjaNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "33e1d51e.mp3",
+  "text": "カピバラ",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "69bf5591.mp3",
+  "text": "カピバラ",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "03f73cc6.mp3",
+  "text": "heißt: Capybara",
+  "voice": "de-DE-KatjaNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "2d66061b.mp3",
+  "text": "ウーパールーパー",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "dbd28b3c.mp3",
+  "text": "ウーパールーパー",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "57f030bc.mp3",
+  "text": "heißt: Axolotl",
+  "voice": "de-DE-KatjaNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "3912560e.mp3",
+  "text": "ねこ",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "8803ba5d.mp3",
+  "text": "ねこ",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "2986a552.mp3",
+  "text": "heißt: Katze",
+  "voice": "de-DE-KatjaNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "06a560c6.mp3",
+  "text": "いぬ",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "8f2e99d1.mp3",
+  "text": "いぬ",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "3d589798.mp3",
+  "text": "heißt: Hund",
+  "voice": "de-DE-KatjaNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "25366eeb.mp3",
+  "text": "うさぎ",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "bee0f6b2.mp3",
+  "text": "うさぎ",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "4b8202e6.mp3",
+  "text": "heißt: Hase",
+  "voice": "de-DE-KatjaNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "e01885b8.mp3",
+  "text": "とり",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "68fccdcb.mp3",
+  "text": "とり",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "e4804f42.mp3",
+  "text": "heißt: Vogel",
+  "voice": "de-DE-KatjaNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "0e7bad2c.mp3",
+  "text": "さかな",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "50c26f75.mp3",
+  "text": "さかな",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "ae403d8e.mp3",
+  "text": "heißt: Fisch",
+  "voice": "de-DE-KatjaNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "168e20a7.mp3",
+  "text": "くま",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "9b4fc394.mp3",
+  "text": "くま",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "096306ff.mp3",
+  "text": "heißt: Bär",
+  "voice": "de-DE-KatjaNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "01b1550e.mp3",
+  "text": "さる",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "efa1247d.mp3",
+  "text": "さる",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "01aa562b.mp3",
+  "text": "heißt: Affe",
+  "voice": "de-DE-KatjaNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "4717830e.mp3",
+  "text": "きつね",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "7e9db9ff.mp3",
+  "text": "きつね",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "061fac50.mp3",
+  "text": "heißt: Fuchs",
+  "voice": "de-DE-KatjaNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "4977e76d.mp3",
+  "text": "あか",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "6829df3e.mp3",
+  "text": "あか",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "346c4c42.mp3",
+  "text": "heißt: Rot",
+  "voice": "de-DE-KatjaNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "4877e5da.mp3",
+  "text": "あお",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "6929e0d1.mp3",
+  "text": "あお",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "74a336dd.mp3",
+  "text": "heißt: Blau",
+  "voice": "de-DE-KatjaNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "a6c6d54e.mp3",
+  "text": "きいろ",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "5f1f997f.mp3",
+  "text": "きいろ",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "eef70e6b.mp3",
+  "text": "heißt: Gelb",
+  "voice": "de-DE-KatjaNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "d150c40c.mp3",
+  "text": "みどり",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "e7c73ab1.mp3",
+  "text": "みどり",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "c018fd5e.mp3",
+  "text": "heißt: Grün",
+  "voice": "de-DE-KatjaNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "1c57aae8.mp3",
+  "text": "ピンク",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "66249e19.mp3",
+  "text": "ピンク",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "a96f0f26.mp3",
+  "text": "heißt: Rosa",
+  "voice": "de-DE-KatjaNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "41709a3b.mp3",
+  "text": "むらさき",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "a900065c.mp3",
+  "text": "むらさき",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "f0e59669.mp3",
+  "text": "heißt: Lila",
+  "voice": "de-DE-KatjaNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "a7ac4a32.mp3",
+  "text": "しろ",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "2da60345.mp3",
+  "text": "しろ",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "6b3160b1.mp3",
+  "text": "heißt: Weiß",
+  "voice": "de-DE-KatjaNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "e78f69aa.mp3",
+  "text": "くろ",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "6e4f7cbd.mp3",
+  "text": "くろ",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "9b40bb3d.mp3",
+  "text": "heißt: Schwarz",
+  "voice": "de-DE-KatjaNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "13a5753d.mp3",
+  "text": "いち",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "8a2e91f2.mp3",
+  "text": "いち",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "d337e7e0.mp3",
+  "text": "heißt: Eins",
+  "voice": "de-DE-KatjaNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "c57de54f.mp3",
+  "text": "に",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "276eb6f6.mp3",
+  "text": "に",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "03fad9d4.mp3",
+  "text": "heißt: Zwei",
+  "voice": "de-DE-KatjaNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "e9b12f46.mp3",
+  "text": "さん",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "f7a13115.mp3",
+  "text": "さん",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "437db35d.mp3",
+  "text": "heißt: Drei",
+  "voice": "de-DE-KatjaNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "278da543.mp3",
+  "text": "よん",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "2e34e9f0.mp3",
+  "text": "よん",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "1b04f373.mp3",
+  "text": "heißt: Vier",
+  "voice": "de-DE-KatjaNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "da7e065e.mp3",
+  "text": "ご",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "026e7cb7.mp3",
+  "text": "ご",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "06ed41db.mp3",
+  "text": "heißt: Fünf",
+  "voice": "de-DE-KatjaNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "e384eb72.mp3",
+  "text": "ろく",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "ca3c9b49.mp3",
+  "text": "ろく",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "ef5ab533.mp3",
+  "text": "heißt: Sechs",
+  "voice": "de-DE-KatjaNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "281479e2.mp3",
+  "text": "なな",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "89017d59.mp3",
+  "text": "なな",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "90362add.mp3",
+  "text": "heißt: Sieben",
+  "voice": "de-DE-KatjaNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "fb3fd746.mp3",
+  "text": "はち",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "82082e19.mp3",
+  "text": "はち",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "bea03185.mp3",
+  "text": "heißt: Acht",
+  "voice": "de-DE-KatjaNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "39b68906.mp3",
+  "text": "きゅう",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "c8138847.mp3",
+  "text": "きゅう",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "1d8c7ffb.mp3",
+  "text": "heißt: Neun",
+  "voice": "de-DE-KatjaNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "25ccb589.mp3",
+  "text": "じゅう",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "e2680eac.mp3",
+  "text": "じゅう",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "f5778c56.mp3",
+  "text": "heißt: Zehn",
+  "voice": "de-DE-KatjaNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "8a21e12b.mp3",
+  "text": "りんご",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "0f0adcae.mp3",
+  "text": "りんご",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "09009b1b.mp3",
+  "text": "heißt: Apfel",
+  "voice": "de-DE-KatjaNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "562c444b.mp3",
+  "text": "いちご",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "2d687852.mp3",
+  "text": "いちご",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "36e6dadb.mp3",
+  "text": "heißt: Erdbeere",
+  "voice": "de-DE-KatjaNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "7c53c1de.mp3",
+  "text": "バナナ",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "7be92ebb.mp3",
+  "text": "バナナ",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "037a6eb0.mp3",
+  "text": "heißt: Banane",
+  "voice": "de-DE-KatjaNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "eadc2451.mp3",
+  "text": "おにぎり",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "bad2e5f6.mp3",
+  "text": "おにぎり",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "9c44a4ae.mp3",
+  "text": "heißt: Reisbällchen",
+  "voice": "de-DE-KatjaNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "08bf4ed9.mp3",
+  "text": "たまご",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "c345dc50.mp3",
+  "text": "たまご",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "a63697af.mp3",
+  "text": "heißt: Ei",
+  "voice": "de-DE-KatjaNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "38924c3a.mp3",
+  "text": "ケーキ",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "23468c33.mp3",
+  "text": "ケーキ",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "757e7c29.mp3",
+  "text": "heißt: Kuchen",
+  "voice": "de-DE-KatjaNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "4993eb0b.mp3",
+  "text": "アイス",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "6f73c5d2.mp3",
+  "text": "アイス",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "83f10f54.mp3",
+  "text": "heißt: Eis",
+  "voice": "de-DE-KatjaNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "f24986ab.mp3",
+  "text": "みず",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "77136d58.mp3",
+  "text": "みず",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "3cc3621c.mp3",
+  "text": "heißt: Wasser",
+  "voice": "de-DE-KatjaNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "b2f636da.mp3",
+  "text": "ママ",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "fb880581.mp3",
+  "text": "ママ",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "cb877125.mp3",
+  "text": "heißt: Mama",
+  "voice": "de-DE-KatjaNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "be7e4604.mp3",
+  "text": "パパ",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "fc8bd8ab.mp3",
+  "text": "パパ",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "68452909.mp3",
+  "text": "heißt: Papa",
+  "voice": "de-DE-KatjaNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "925a8bf7.mp3",
+  "text": "おばあちゃん",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "2e30966c.mp3",
+  "text": "おばあちゃん",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "c1c1141c.mp3",
+  "text": "heißt: Oma",
+  "voice": "de-DE-KatjaNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "04a61761.mp3",
+  "text": "おじいちゃん",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "97a8e44a.mp3",
+  "text": "おじいちゃん",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "d5a0dfed.mp3",
+  "text": "heißt: Opa",
+  "voice": "de-DE-KatjaNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "e6b4a382.mp3",
+  "text": "あかちゃん",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "c38874db.mp3",
+  "text": "あかちゃん",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "b89c13f5.mp3",
+  "text": "heißt: Baby",
+  "voice": "de-DE-KatjaNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "28a9ea73.mp3",
+  "text": "ともだち",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "a64d89d8.mp3",
+  "text": "ともだち",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "c77e54f6.mp3",
+  "text": "heißt: Freund oder Freundin",
+  "voice": "de-DE-KatjaNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "dd42b414.mp3",
+  "text": "ねこがすきです",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "e19003b9.mp3",
+  "text": "ねこがすきです",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "79a93aa7.mp3",
+  "text": "heißt: Ich mag Katzen",
+  "voice": "de-DE-KatjaNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "c0dc4d75.mp3",
+  "text": "げんき?",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "452c00ca.mp3",
+  "text": "げんき?",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "f8a07051.mp3",
+  "text": "heißt: Geht’s dir gut?",
+  "voice": "de-DE-KatjaNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "8ceeec6d.mp3",
+  "text": "いただきます",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "1095144e.mp3",
+  "text": "いただきます",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "002bd64b.mp3",
+  "text": "heißt: Guten Appetit",
+  "voice": "de-DE-KatjaNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "ba79befe.mp3",
+  "text": "おいしい!",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "40cb0a97.mp3",
+  "text": "おいしい!",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "4662831e.mp3",
+  "text": "heißt: Lecker!",
+  "voice": "de-DE-KatjaNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "74b2b91d.mp3",
+  "text": "おなかがすいた",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "6dd95e34.mp3",
+  "text": "おなかがすいた",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "bfbbbeea.mp3",
+  "text": "heißt: Ich habe Hunger",
+  "voice": "de-DE-KatjaNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "1ff01ae4.mp3",
+  "text": "いっしょにあそぼう!",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "8fd5d3df.mp3",
+  "text": "いっしょにあそぼう!",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "ee5965b3.mp3",
+  "text": "heißt: Lass uns zusammen spielen!",
+  "voice": "de-DE-KatjaNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "203165c7.mp3",
+  "text": "だいすき!",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "2926d106.mp3",
+  "text": "だいすき!",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "57f756ef.mp3",
+  "text": "heißt: Ich hab dich sehr lieb!",
+  "voice": "de-DE-KatjaNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "83599e15.mp3",
+  "text": "こんにちは、キキ!",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "534e49fc.mp3",
+  "text": "こんにちは、キキ!",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "bb85b1ec.mp3",
+  "text": "heißt: Hallo, Kiki!",
+  "voice": "de-DE-KatjaNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "572540a1.mp3",
+  "text": "すごい、キキ!",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "a5792624.mp3",
+  "text": "すごい、キキ!",
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "2e83ad27.mp3",
+  "text": "heißt: Toll, Kiki!",
+  "voice": "de-DE-KatjaNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "fc26d6fc.mp3",
+  "text": "こんにちは",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "049407eb.mp3",
+  "text": "こんにちは",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "c0e412f6.mp3",
+  "text": "heißt: Hallo",
+  "voice": "de-DE-ConradNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "35eccb27.mp3",
+  "text": "おはようございます",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "9768d070.mp3",
+  "text": "おはようございます",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "c6d49f8d.mp3",
+  "text": "heißt: Guten Morgen",
+  "voice": "de-DE-ConradNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "129f5a5b.mp3",
+  "text": "おやすみ",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "df0ebe3a.mp3",
+  "text": "おやすみ",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "c265c519.mp3",
+  "text": "heißt: Gute Nacht",
+  "voice": "de-DE-ConradNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "71052c55.mp3",
+  "text": "ありがとう",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "f8e58fe6.mp3",
+  "text": "ありがとう",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "e397b54d.mp3",
+  "text": "heißt: Danke",
+  "voice": "de-DE-ConradNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "3b2d8fa6.mp3",
+  "text": "ごめんね",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "62a803bf.mp3",
+  "text": "ごめんね",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "678059b6.mp3",
+  "text": "heißt: Entschuldigung",
+  "voice": "de-DE-ConradNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "76368ef5.mp3",
+  "text": "バイバイ",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "c7daeb0c.mp3",
+  "text": "バイバイ",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "eda057ea.mp3",
+  "text": "heißt: Tschüss",
+  "voice": "de-DE-ConradNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "bea56b6e.mp3",
+  "text": "はい",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "e931d4c7.mp3",
+  "text": "はい",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "dd077a8b.mp3",
+  "text": "heißt: Ja",
+  "voice": "de-DE-ConradNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "f1a2dbc7.mp3",
+  "text": "いいえ",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "d0be2274.mp3",
+  "text": "いいえ",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "6320e370.mp3",
+  "text": "heißt: Nein",
+  "voice": "de-DE-ConradNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "d268fc18.mp3",
+  "text": "キアナです",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "1ec60b67.mp3",
+  "text": "キアナです",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "867fd16f.mp3",
+  "text": "heißt: Ich bin Kiana",
+  "voice": "de-DE-ConradNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "2e33f573.mp3",
+  "text": "キキです",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "e4c6677a.mp3",
+  "text": "キキです",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "e0b82737.mp3",
+  "text": "heißt: Ich bin Kiki",
+  "voice": "de-DE-ConradNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "76aa67ff.mp3",
+  "text": "なまえはキアナです",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "ffdebc9c.mp3",
+  "text": "なまえはキアナです",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "24090032.mp3",
+  "text": "heißt: Mein Name ist Kiana",
+  "voice": "de-DE-ConradNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "c4cd17b9.mp3",
+  "text": "おなまえは?",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "4e147954.mp3",
+  "text": "おなまえは?",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "240b9822.mp3",
+  "text": "heißt: Wie heißt du?",
+  "voice": "de-DE-ConradNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "e6e9f2c0.mp3",
+  "text": "はじめまして",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "731d40a1.mp3",
+  "text": "はじめまして",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "72c54b0a.mp3",
+  "text": "heißt: Schön, dich kennenzulernen",
+  "voice": "de-DE-ConradNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "097dc183.mp3",
+  "text": "よろしくね",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "97b2259c.mp3",
+  "text": "よろしくね",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "638473be.mp3",
+  "text": "heißt: Auf gute Freundschaft",
+  "voice": "de-DE-ConradNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "08aed8d8.mp3",
+  "text": "ななさいです",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "5f367cf9.mp3",
+  "text": "ななさいです",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "fa8164ae.mp3",
+  "text": "heißt: Ich bin sieben Jahre alt",
+  "voice": "de-DE-ConradNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "7dc62197.mp3",
+  "text": "おんなのこです",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "9c867470.mp3",
+  "text": "おんなのこです",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "3d433988.mp3",
+  "text": "heißt: Ich bin ein Mädchen",
+  "voice": "de-DE-ConradNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "40eaf9e0.mp3",
+  "text": "ドイツからです",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "c5882e53.mp3",
+  "text": "ドイツからです",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "acf122bd.mp3",
+  "text": "heißt: Ich komme aus Deutschland",
+  "voice": "de-DE-ConradNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "f7d7c285.mp3",
+  "text": "げんきです",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "a43ec5c2.mp3",
+  "text": "げんきです",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "22945246.mp3",
+  "text": "heißt: Mir geht es gut",
+  "voice": "de-DE-ConradNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "10301c80.mp3",
+  "text": "ねむいです",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "d07c31eb.mp3",
+  "text": "ねむいです",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "aa47a629.mp3",
+  "text": "heißt: Ich bin müde",
+  "voice": "de-DE-ConradNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "6c1f6bc0.mp3",
+  "text": "うれしいです",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "a5119b9d.mp3",
+  "text": "うれしいです",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "a65d7db6.mp3",
+  "text": "heißt: Ich freue mich",
+  "voice": "de-DE-ConradNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "4c08ecb5.mp3",
+  "text": "カピバラ",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "4e5b4c00.mp3",
+  "text": "カピバラ",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "b42a2a3d.mp3",
+  "text": "heißt: Capybara",
+  "voice": "de-DE-ConradNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "631f93b0.mp3",
+  "text": "ウーパールーパー",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "b1564519.mp3",
+  "text": "ウーパールーパー",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "ee62332d.mp3",
+  "text": "heißt: Axolotl",
+  "voice": "de-DE-ConradNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "e9a131f1.mp3",
+  "text": "ねこ",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "85959bc0.mp3",
+  "text": "ねこ",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "7bca39bb.mp3",
+  "text": "heißt: Katze",
+  "voice": "de-DE-ConradNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "d8401c2d.mp3",
+  "text": "いぬ",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "bef55d7c.mp3",
+  "text": "いぬ",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "1a1a591b.mp3",
+  "text": "heißt: Hund",
+  "voice": "de-DE-ConradNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "66e094be.mp3",
+  "text": "うさぎ",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "6b2bd10d.mp3",
+  "text": "うさぎ",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "e20221dd.mp3",
+  "text": "heißt: Hase",
+  "voice": "de-DE-ConradNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "faac85a7.mp3",
+  "text": "とり",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "45331132.mp3",
+  "text": "とり",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "fab7f8d3.mp3",
+  "text": "heißt: Vogel",
+  "voice": "de-DE-ConradNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "faba5d51.mp3",
+  "text": "さかな",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "8590284e.mp3",
+  "text": "さかな",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "ba43c4a7.mp3",
+  "text": "heißt: Fisch",
+  "voice": "de-DE-ConradNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "c4ece300.mp3",
+  "text": "くま",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "b2ea11a5.mp3",
+  "text": "くま",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "89f93fca.mp3",
+  "text": "heißt: Bär",
+  "voice": "de-DE-ConradNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "b1fbcfa1.mp3",
+  "text": "さる",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "1e859410.mp3",
+  "text": "さる",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "d76e1d0c.mp3",
+  "text": "heißt: Affe",
+  "voice": "de-DE-ConradNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "c70daf5b.mp3",
+  "text": "きつね",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "0208dd88.mp3",
+  "text": "きつね",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "d85ff8d9.mp3",
+  "text": "heißt: Fuchs",
+  "voice": "de-DE-ConradNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "994ec38a.mp3",
+  "text": "あか",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "be9b8673.mp3",
+  "text": "あか",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "b98512eb.mp3",
+  "text": "heißt: Rot",
+  "voice": "de-DE-ConradNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "9a4ec51d.mp3",
+  "text": "あお",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "bd9b84e0.mp3",
+  "text": "あお",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "cc74b6ee.mp3",
+  "text": "heißt: Blau",
+  "voice": "de-DE-ConradNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "e68d62db.mp3",
+  "text": "きいろ",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "22898ec8.mp3",
+  "text": "きいろ",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "6e8d5abc.mp3",
+  "text": "heißt: Gelb",
+  "voice": "de-DE-ConradNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "42276e7d.mp3",
+  "text": "みどり",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "5a2fba3e.mp3",
+  "text": "みどり",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "6b387a9d.mp3",
+  "text": "heißt: Grün",
+  "voice": "de-DE-ConradNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "721368ed.mp3",
+  "text": "ピンク",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "9ad4cf2a.mp3",
+  "text": "ピンク",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "9688fb31.mp3",
+  "text": "heißt: Rosa",
+  "voice": "de-DE-ConradNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "afa53488.mp3",
+  "text": "むらさき",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "01032c11.mp3",
+  "text": "むらさき",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "fa542cda.mp3",
+  "text": "heißt: Lila",
+  "voice": "de-DE-ConradNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "f8024e01.mp3",
+  "text": "しろ",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "808aab84.mp3",
+  "text": "しろ",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "ed7c7ece.mp3",
+  "text": "heißt: Weiß",
+  "voice": "de-DE-ConradNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "b7ee6189.mp3",
+  "text": "くろ",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "dfe8c57c.mp3",
+  "text": "くろ",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "bcde7528.mp3",
+  "text": "heißt: Schwarz",
+  "voice": "de-DE-ConradNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "cb4007b6.mp3",
+  "text": "いち",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "c3f5655b.mp3",
+  "text": "いち",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "c535bf07.mp3",
+  "text": "heißt: Eins",
+  "voice": "de-DE-ConradNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "9fb97a2a.mp3",
+  "text": "に",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "4df48685.mp3",
+  "text": "に",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "2663a9b3.mp3",
+  "text": "heißt: Zwei",
+  "voice": "de-DE-ConradNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "99fba9d9.mp3",
+  "text": "さん",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "16858778.mp3",
+  "text": "さん",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "eeb7f612.mp3",
+  "text": "heißt: Drei",
+  "voice": "de-DE-ConradNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "a22e0b6c.mp3",
+  "text": "よん",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "9de57e6d.mp3",
+  "text": "よん",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "c5262ad4.mp3",
+  "text": "heißt: Vier",
+  "voice": "de-DE-ConradNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "82b94c83.mp3",
+  "text": "ご",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "7ef4d3a8.mp3",
+  "text": "ご",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "b8c48ba4.mp3",
+  "text": "heißt: Fünf",
+  "voice": "de-DE-ConradNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "b622f1f5.mp3",
+  "text": "ろく",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "e1dd9ab4.mp3",
+  "text": "ろく",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "609c2cf6.mp3",
+  "text": "heißt: Sechs",
+  "voice": "de-DE-ConradNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "dab26375.mp3",
+  "text": "なな",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "bd384b48.mp3",
+  "text": "なな",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "32d7aebe.mp3",
+  "text": "heißt: Sieben",
+  "voice": "de-DE-ConradNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "e3a5a5ad.mp3",
+  "text": "はち",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "c4319a88.mp3",
+  "text": "はち",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "c93e7522.mp3",
+  "text": "heißt: Acht",
+  "voice": "de-DE-ConradNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "c39ccc73.mp3",
+  "text": "きゅう",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "bd95a64c.mp3",
+  "text": "きゅう",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "433ec624.mp3",
+  "text": "heißt: Neun",
+  "voice": "de-DE-ConradNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "0f0af980.mp3",
+  "text": "じゅう",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "a3411fe7.mp3",
+  "text": "じゅう",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "4181e1e9.mp3",
+  "text": "heißt: Zehn",
+  "voice": "de-DE-ConradNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "26e7687a.mp3",
+  "text": "りんご",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "053e8e45.mp3",
+  "text": "りんご",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "0cddf31e.mp3",
+  "text": "heißt: Apfel",
+  "voice": "de-DE-ConradNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "d817f8c6.mp3",
+  "text": "いちご",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "8a34e69d.mp3",
+  "text": "いちご",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "66f1b5c0.mp3",
+  "text": "heißt: Erdbeere",
+  "voice": "de-DE-ConradNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "c8b7298f.mp3",
+  "text": "バナナ",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "b984a870.mp3",
+  "text": "バナナ",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "ee6572f3.mp3",
+  "text": "heißt: Banane",
+  "voice": "de-DE-ConradNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "0f11ad6a.mp3",
+  "text": "おにぎり",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "6b82bb3f.mp3",
+  "text": "おにぎり",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "7cb3425d.mp3",
+  "text": "heißt: Reisbällchen",
+  "voice": "de-DE-ConradNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "157a47ac.mp3",
+  "text": "たまご",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "132a4953.mp3",
+  "text": "たまご",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "fd056e54.mp3",
+  "text": "heißt: Ei",
+  "voice": "de-DE-ConradNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "a900c237.mp3",
+  "text": "ケーキ",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "d525eec4.mp3",
+  "text": "ケーキ",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "3fb2758e.mp3",
+  "text": "heißt: Kuchen",
+  "voice": "de-DE-ConradNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "7dc28d5e.mp3",
+  "text": "アイス",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "e3d44a69.mp3",
+  "text": "アイス",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "768c6765.mp3",
+  "text": "heißt: Eis",
+  "voice": "de-DE-ConradNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "a9650b3c.mp3",
+  "text": "みず",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "cf265b49.mp3",
+  "text": "みず",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "5bbf501f.mp3",
+  "text": "heißt: Wasser",
+  "voice": "de-DE-ConradNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "27ef3fcd.mp3",
+  "text": "ママ",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "506833b8.mp3",
+  "text": "ママ",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "dfb3805e.mp3",
+  "text": "heißt: Mama",
+  "voice": "de-DE-ConradNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "7110c997.mp3",
+  "text": "パパ",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "0f52d6e2.mp3",
+  "text": "パパ",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "e444a90a.mp3",
+  "text": "heißt: Papa",
+  "voice": "de-DE-ConradNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "0063aac8.mp3",
+  "text": "おばあちゃん",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "1f8ff9bd.mp3",
+  "text": "おばあちゃん",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "25ea62cd.mp3",
+  "text": "heißt: Oma",
+  "voice": "de-DE-ConradNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "15b31cbe.mp3",
+  "text": "おじいちゃん",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "835877ab.mp3",
+  "text": "おじいちゃん",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "120a96fc.mp3",
+  "text": "heißt: Opa",
+  "voice": "de-DE-ConradNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "4a577b7f.mp3",
+  "text": "あかちゃん",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "37af8554.mp3",
+  "text": "あかちゃん",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "13c171fe.mp3",
+  "text": "heißt: Baby",
+  "voice": "de-DE-ConradNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "cfa06554.mp3",
+  "text": "ともだち",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "05fc276d.mp3",
+  "text": "ともだち",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "5ce5037d.mp3",
+  "text": "heißt: Freund oder Freundin",
+  "voice": "de-DE-ConradNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "3cb7487d.mp3",
+  "text": "ねこがすきです",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "14d57926.mp3",
+  "text": "ねこがすきです",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "0ecc15d4.mp3",
+  "text": "heißt: Ich mag Katzen",
+  "voice": "de-DE-ConradNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "3940a2b6.mp3",
+  "text": "げんき?",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "82da32d7.mp3",
+  "text": "げんき?",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "8be93ca0.mp3",
+  "text": "heißt: Geht’s dir gut?",
+  "voice": "de-DE-ConradNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "8ebf384a.mp3",
+  "text": "いただきます",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "3fba30f3.mp3",
+  "text": "いただきます",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "30bd92f0.mp3",
+  "text": "heißt: Guten Appetit",
+  "voice": "de-DE-ConradNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "9db4e8d3.mp3",
+  "text": "おいしい!",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "cb7ba070.mp3",
+  "text": "おいしい!",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "f27c49e3.mp3",
+  "text": "heißt: Lecker!",
+  "voice": "de-DE-ConradNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "cba3ec80.mp3",
+  "text": "おなかがすいた",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "4c4f8377.mp3",
+  "text": "おなかがすいた",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "233b9583.mp3",
+  "text": "heißt: Ich habe Hunger",
+  "voice": "de-DE-ConradNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "758d48ab.mp3",
+  "text": "いっしょにあそぼう!",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "44bbdf12.mp3",
+  "text": "いっしょにあそぼう!",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "8b93de5e.mp3",
+  "text": "heißt: Lass uns zusammen spielen!",
+  "voice": "de-DE-ConradNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "ba695c7a.mp3",
+  "text": "だいすき!",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "718959d9.mp3",
+  "text": "だいすき!",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "549705da.mp3",
+  "text": "heißt: Ich hab dich sehr lieb!",
+  "voice": "de-DE-ConradNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "cd63f278.mp3",
+  "text": "こんにちは、キキ!",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "1c15aaf7.mp3",
+  "text": "こんにちは、キキ!",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "b1542385.mp3",
+  "text": "heißt: Hallo, Kiki!",
+  "voice": "de-DE-ConradNeural",
+  "rate": "+0%"
+ },
+ {
+  "file": "74676348.mp3",
+  "text": "すごい、キキ!",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-10%"
+ },
+ {
+  "file": "9116a12b.mp3",
+  "text": "すごい、キキ!",
+  "voice": "ja-JP-KeitaNeural",
+  "rate": "-45%"
+ },
+ {
+  "file": "35ca8be8.mp3",
+  "text": "heißt: Toll, Kiki!",
+  "voice": "de-DE-ConradNeural",
+  "rate": "+0%"
+ }
+]
